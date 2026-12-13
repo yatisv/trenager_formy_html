@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<!-- saved from url=(0067)https://01a27013-49da-788c-bd3a-1636e2140c92.arena.site/?embed=true -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0e14">
+  <meta name="description" content="FORM LAB — интерактивная игра-тренажёр по элементам HTML-форм: 10 заданий, блоки кода, баллы и оценка.">
+  <title>FORM LAB — тренажёр HTML-форм</title>
+  <script src="./browser@4"></script><style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial,
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji');
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring:where(:not(iframe)) {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type='button'], [type='reset'], [type='submit']), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden='until-found'])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .hidden {
+    display: none;
+  }
+}
+</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./css2(1)" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #090c12;
+      --panel: #111620;
+      --panel-2: #161c28;
+      --line: rgba(255,255,255,.1);
+      --muted: #919bad;
+      --text: #f3f6f9;
+      --lime: #c8ff58;
+      --cyan: #65e8ff;
+      --violet: #a997ff;
+      --danger: #ff7085;
+      --warning: #ffc966;
+      --success: #83eead;
+      --mono: "JetBrains Mono", monospace;
+      --display: "Unbounded", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background: var(--bg);
+      font-family: "Manrope", sans-serif;
+      overflow-x: hidden;
+    }
+    button, input, textarea, select { font: inherit; }
+    button { color: inherit; }
+    button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, [tabindex]:focus-visible, a:focus-visible {
+      outline: 2px solid var(--lime);
+      outline-offset: 3px;
+    }
+    ::selection { background: var(--lime); color: #10150a; }
+    .hidden { display: none !important; }
+    .screen { min-height: 100vh; position: relative; z-index: 1; }
+    .ambient { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
+    .ambient::before {
+      content: ""; position: absolute; inset: 0;
+      background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: linear-gradient(to bottom, black, transparent 90%);
+    }
+    .orb { position: absolute; border-radius: 50%; filter: blur(100px); opacity: .13; animation: drift 16s ease-in-out infinite alternate; }
+    .orb.one { width: 520px; height: 520px; background: var(--lime); top: -220px; right: -140px; }
+    .orb.two { width: 480px; height: 480px; background: #6755ff; bottom: -240px; left: -160px; animation-delay: -7s; }
+    .orb.three { width: 320px; height: 320px; background: var(--cyan); top: 40%; left: 55%; opacity: .06; animation-delay: -3s; }
+    @keyframes drift { to { transform: translate3d(45px, 35px, 0) scale(1.1); } }
+    .icon { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: 0 0 auto; }
+    .icon-sm { width: 16px; height: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-family: var(--display); font-weight: 600; letter-spacing: -.04em; }
+    .brand-mark { width: 38px; height: 38px; border: 1px solid rgba(200,255,88,.45); background: rgba(200,255,88,.09); color: var(--lime); display: grid; place-items: center; border-radius: 11px; font-family: var(--mono); font-size: 15px; box-shadow: inset 0 0 20px rgba(200,255,88,.04); }
+    .brand small { display: block; font-family: var(--mono); color: var(--muted); font-size: 9px; letter-spacing: .16em; margin-top: 3px; font-weight: 500; }
+    .eyebrow { font: 600 11px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--lime); }
+    .btn { border: 1px solid var(--line); background: rgba(255,255,255,.045); border-radius: 12px; min-height: 44px; padding: 0 17px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; cursor: pointer; font-weight: 700; font-size: 14px; transition: transform .2s, border-color .2s, background .2s, color .2s, opacity .2s; }
+    .btn:hover:not(:disabled) { transform: translateY(-2px); border-color: rgba(255,255,255,.25); background: rgba(255,255,255,.075); }
+    .btn:active:not(:disabled) { transform: translateY(0); }
+    .btn:disabled { opacity: .35; cursor: not-allowed; }
+    .btn-primary { background: var(--lime); border-color: var(--lime); color: #12180a; box-shadow: 0 10px 35px rgba(200,255,88,.12); }
+    .btn-primary:hover:not(:disabled) { background: #d6ff80; border-color: #d6ff80; box-shadow: 0 13px 40px rgba(200,255,88,.2); }
+    .btn-ghost { background: transparent; }
+    .btn-danger { color: var(--danger); }
+    .kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 1px 5px; font: 10px var(--mono); color: var(--muted); }
+
+    /* Welcome */
+    #welcome { display: flex; flex-direction: column; padding: 28px clamp(20px, 5vw, 76px) 34px; }
+    .welcome-nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .lesson-pill { border: 1px solid var(--line); border-radius: 100px; padding: 9px 14px; font: 500 11px var(--mono); color: #bec6d3; background: rgba(10,13,19,.45); backdrop-filter: blur(12px); }
+    .lesson-pill i { display: inline-block; width: 6px; height: 6px; background: var(--lime); border-radius: 50%; margin-right: 8px; box-shadow: 0 0 12px var(--lime); }
+    .welcome-grid { flex: 1; display: grid; grid-template-columns: minmax(0, .95fr) minmax(420px, 1.05fr); gap: clamp(40px, 6vw, 90px); align-items: center; max-width: 1440px; width: 100%; margin: 42px auto 0; }
+    .welcome-copy h1 { font: 600 clamp(40px, 5.4vw, 78px)/1.06 var(--display); letter-spacing: -.065em; margin: 17px 0 24px; max-width: 800px; }
+    .welcome-copy h1 span { color: var(--lime); }
+    .welcome-lead { color: #abb4c2; font-size: clamp(15px, 1.4vw, 18px); line-height: 1.7; max-width: 600px; margin: 0 0 27px; }
+    .welcome-stats { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 30px; }
+    .stat-chip { padding: 8px 12px; border: 1px solid var(--line); background: rgba(255,255,255,.025); border-radius: 8px; font: 500 11px var(--mono); color: #c6ceda; }
+    .profile-form { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; max-width: 600px; padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: rgba(17,22,32,.74); backdrop-filter: blur(18px); box-shadow: 0 25px 80px rgba(0,0,0,.24); }
+    .profile-form .form-title { grid-column: 1/-1; font-size: 14px; font-weight: 700; margin-bottom: 1px; }
+    .field { display: grid; gap: 7px; }
+    .field > span, .preview-label { font: 600 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: #a7b0bf; }
+    .text-control { width: 100%; min-height: 46px; padding: 11px 13px; border-radius: 10px; border: 1px solid rgba(255,255,255,.13); background: #0c1017; color: var(--text); transition: border .2s, box-shadow .2s; }
+    .text-control::placeholder { color: #586273; }
+    .text-control:focus { border-color: rgba(200,255,88,.65); box-shadow: 0 0 0 3px rgba(200,255,88,.07); outline: none; }
+    .profile-form .btn { grid-column: 1/-1; margin-top: 3px; }
+    .profile-error { grid-column: 1/-1; color: var(--danger); font-size: 12px; min-height: 0; }
+    .resume-note { grid-column: 1/-1; display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--muted); font-size: 11px; }
+    .text-btn { border: 0; background: none; padding: 0; color: var(--lime); cursor: pointer; font-size: 11px; text-decoration: underline; text-underline-offset: 3px; }
+    .hero-visual { position: relative; min-height: 610px; perspective: 1200px; }
+    .hero-photo-wrap { position: absolute; inset: 4% 0 7% 7%; border-radius: 28px; overflow: hidden; border: 1px solid rgba(255,255,255,.16); transform: rotate(2.2deg); box-shadow: 0 45px 100px rgba(0,0,0,.45); animation: heroIn 1s cubic-bezier(.2,.8,.2,1) both; }
+    .hero-photo-wrap::after { content: ""; position: absolute; inset: 0; background: linear-gradient(145deg, rgba(9,12,18,.05), rgba(9,12,18,.42) 65%, #090c12); }
+    .hero-photo { width: 100%; height: 100%; object-fit: cover; filter: saturate(.65) contrast(1.05); }
+    @keyframes heroIn { from { opacity: 0; transform: translateY(30px) rotate(5deg) scale(.96); } }
+    .photo-credit { position: absolute; right: 16px; bottom: 12px; z-index: 2; color: rgba(255,255,255,.55); font-size: 9px; text-decoration: none; }
+    .mock-form { position: absolute; z-index: 3; left: -2%; bottom: 2%; width: min(370px, 78%); padding: 22px; border: 1px solid rgba(255,255,255,.17); border-radius: 20px; background: rgba(15,20,29,.87); backdrop-filter: blur(22px); box-shadow: 0 30px 70px rgba(0,0,0,.45); animation: floatCard 5s ease-in-out infinite; }
+    @keyframes floatCard { 50% { transform: translateY(-9px); } }
+    .mock-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+    .mock-head strong { font-family: var(--display); font-size: 12px; }
+    .window-dots { display: flex; gap: 5px; }
+    .window-dots i { width: 6px; height: 6px; border-radius: 50%; background: #394150; }
+    .window-dots i:first-child { background: var(--lime); }
+    .mock-line { height: 39px; border: 1px solid var(--line); border-radius: 9px; margin: 9px 0; padding: 0 12px; display: flex; align-items: center; font: 11px var(--mono); color: #6e7889; }
+    .mock-line.active { color: #e9edf2; border-color: rgba(200,255,88,.35); }
+    .mock-cursor { display: inline-block; width: 1px; height: 15px; background: var(--lime); margin-left: 3px; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .mock-submit { height: 40px; border-radius: 9px; background: var(--lime); color: #152009; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12px; margin-top: 14px; }
+    .floating-tag { position: absolute; z-index: 4; padding: 10px 13px; border: 1px solid rgba(255,255,255,.16); border-radius: 10px; background: rgba(12,16,23,.85); backdrop-filter: blur(12px); font: 500 12px var(--mono); box-shadow: 0 14px 40px rgba(0,0,0,.25); animation: tagFloat 4s ease-in-out infinite alternate; }
+    .floating-tag.t1 { top: 4%; right: -2%; color: var(--cyan); }
+    .floating-tag.t2 { top: 34%; left: -3%; color: var(--lime); animation-delay: -1.7s; }
+    .floating-tag.t3 { top: 23%; right: -4%; color: var(--violet); animation-delay: -3s; }
+    @keyframes tagFloat { to { transform: translateY(12px) rotate(-2deg); } }
+
+    /* Game shell */
+    #game { padding-bottom: 30px; }
+    .topbar { height: 76px; padding: 0 clamp(16px, 3vw, 42px); display: flex; align-items: center; gap: 22px; border-bottom: 1px solid var(--line); background: rgba(9,12,18,.76); backdrop-filter: blur(20px); position: sticky; top: 0; z-index: 30; }
+    .topbar .brand { margin-right: auto; }
+    .player { display: flex; align-items: center; gap: 10px; padding-right: 22px; border-right: 1px solid var(--line); }
+    .avatar { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: #232b38; color: var(--lime); font: 700 12px var(--mono); }
+    .player-text { line-height: 1.2; }
+    .player-text strong { display: block; font-size: 12px; max-width: 180px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .player-text span { color: var(--muted); font: 9px var(--mono); }
+    .hud { display: flex; gap: 22px; }
+    .hud-item span { display: block; color: var(--muted); font: 9px var(--mono); text-transform: uppercase; letter-spacing: .1em; margin-bottom: 3px; }
+    .hud-item strong { font: 600 14px var(--mono); }
+    .hud-item strong em { color: var(--muted); font-size: 10px; font-style: normal; font-weight: 400; }
+    .top-actions { display: flex; gap: 8px; }
+    .top-actions .btn { min-height: 38px; padding: 0 12px; font-size: 12px; }
+    .game-layout { max-width: 1540px; margin: 0 auto; padding: 26px clamp(16px, 3vw, 42px) 0; display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 26px; }
+    .task-sidebar { position: sticky; top: 102px; align-self: start; }
+    .sidebar-label { display: flex; justify-content: space-between; color: var(--muted); font: 600 10px var(--mono); text-transform: uppercase; letter-spacing: .1em; margin: 0 3px 12px; }
+    .task-map { display: grid; gap: 6px; }
+    .map-item { width: 100%; border: 1px solid transparent; background: transparent; border-radius: 10px; padding: 10px; display: flex; align-items: center; gap: 10px; text-align: left; cursor: pointer; color: #8993a4; transition: .2s; }
+    .map-item:hover { background: rgba(255,255,255,.04); color: #d7dde6; }
+    .map-item.active { background: rgba(200,255,88,.075); border-color: rgba(200,255,88,.18); color: var(--text); }
+    .map-number { width: 27px; height: 27px; flex: 0 0 auto; border-radius: 8px; border: 1px solid var(--line); display: grid; place-items: center; font: 600 10px var(--mono); }
+    .map-item.active .map-number { color: #131a09; background: var(--lime); border-color: var(--lime); }
+    .map-item.done .map-number { color: var(--success); border-color: rgba(131,238,173,.3); background: rgba(131,238,173,.08); }
+    .map-item.active.done .map-number { color: #10180c; background: var(--success); }
+    .map-name { font-size: 11px; line-height: 1.3; font-weight: 600; }
+    .map-score { margin-left: auto; font: 9px var(--mono); color: var(--muted); }
+    .grade-key { margin-top: 20px; border-top: 1px solid var(--line); padding: 17px 4px; }
+    .grade-key p { margin: 0 0 10px; color: var(--muted); font: 9px var(--mono); text-transform: uppercase; letter-spacing: .1em; }
+    .grade-row { display: flex; justify-content: space-between; font-size: 10px; color: #aab3c0; margin: 7px 0; }
+    .grade-row b { color: var(--text); font-family: var(--mono); }
+    .workspace { min-width: 0; }
+    .overall-progress { height: 3px; background: rgba(255,255,255,.07); border-radius: 10px; overflow: hidden; margin-bottom: 25px; }
+    .overall-progress > div { height: 100%; width: 0; background: linear-gradient(90deg, var(--lime), var(--cyan)); border-radius: inherit; transition: width .6s cubic-bezier(.2,.8,.2,1); box-shadow: 0 0 16px rgba(200,255,88,.4); }
+    .task-heading { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: start; margin-bottom: 22px; animation: enter .4s ease both; }
+    @keyframes enter { from { opacity: 0; transform: translateY(9px); } }
+    .task-heading h1 { font: 600 clamp(24px, 3vw, 38px)/1.15 var(--display); letter-spacing: -.045em; margin: 9px 0 11px; }
+    .task-scenario { color: #a6b0bf; line-height: 1.6; font-size: 14px; margin: 0; max-width: 780px; }
+    .task-number-big { font: 500 52px/1 var(--mono); color: rgba(255,255,255,.07); letter-spacing: -.08em; }
+    .tag-list { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 13px; }
+    .tag { padding: 5px 8px; border: 1px solid rgba(101,232,255,.17); background: rgba(101,232,255,.05); color: #9deeff; border-radius: 6px; font: 10px var(--mono); }
+    .challenge-grid { display: grid; grid-template-columns: minmax(270px, .72fr) minmax(460px, 1.28fr); gap: 18px; align-items: start; }
+    .panel { border: 1px solid var(--line); border-radius: 17px; background: rgba(17,22,32,.86); box-shadow: 0 18px 60px rgba(0,0,0,.16); overflow: hidden; }
+    .panel-head { min-height: 49px; padding: 0 16px; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 12px; background: rgba(255,255,255,.018); }
+    .panel-title { display: flex; align-items: center; gap: 8px; font: 600 10px var(--mono); color: #b4bdcb; text-transform: uppercase; letter-spacing: .08em; }
+    .panel-title .icon { color: var(--lime); }
+    .live-badge { font: 500 8px var(--mono); letter-spacing: .1em; color: var(--success); display: flex; gap: 5px; align-items: center; }
+    .live-badge::before { content: ""; width: 5px; height: 5px; background: currentColor; border-radius: 50%; box-shadow: 0 0 8px currentColor; }
+    .preview-body { padding: 20px; }
+    .mission { padding: 13px 14px; border-left: 2px solid var(--lime); background: rgba(200,255,88,.045); color: #c0c9d5; font-size: 12px; line-height: 1.55; margin-bottom: 18px; }
+    .browser { border: 1px solid rgba(255,255,255,.11); border-radius: 12px; overflow: hidden; background: #f5f6f4; color: #1a202a; min-height: 220px; }
+    .browser-bar { height: 31px; background: #e4e7e5; border-bottom: 1px solid #d2d6d3; display: flex; align-items: center; padding: 0 10px; gap: 10px; }
+    .browser-bar .window-dots i { background: #b6bdb8; width: 5px; height: 5px; }
+    .browser-bar .window-dots i:first-child { background: #829571; }
+    .browser-url { height: 15px; flex: 1; border-radius: 4px; background: rgba(255,255,255,.7); color: #89918b; font: 7px var(--mono); padding: 2px 8px; }
+    .preview-page { padding: 19px; }
+    .preview-page h3 { margin: 0 0 4px; font-size: 15px; letter-spacing: -.02em; }
+    .preview-page .preview-sub { color: #707973; font-size: 9px; margin: 0 0 16px; }
+    .preview-form { display: grid; gap: 10px; font-family: "Manrope", sans-serif; }
+    .preview-form label, .preview-form legend { font-size: 10px; font-weight: 700; color: #343c36; }
+    .preview-form input[type="text"], .preview-form textarea, .preview-form select { width: 100%; border: 1px solid #cbd1cc; border-radius: 7px; background: white; color: #202720; padding: 8px 9px; font-size: 11px; outline: none; }
+    .preview-form input[type="text"]:focus, .preview-form textarea:focus, .preview-form select:focus { border-color: #72932c; box-shadow: 0 0 0 2px rgba(114,147,44,.12); }
+    .preview-form textarea { resize: vertical; min-height: 75px; line-height: 1.45; }
+    .preview-form input[type="radio"], .preview-form input[type="checkbox"] { accent-color: #72932c; width: 14px; height: 14px; margin: 0 5px 0 0; vertical-align: middle; }
+    .preview-form fieldset { border: 1px solid #cbd1cc; border-radius: 8px; padding: 11px; display: grid; gap: 8px; min-width: 0; }
+    .preview-form legend { padding: 0 5px; }
+    .preview-check { display: block; padding: 5px 7px; border-radius: 5px; transition: background .2s; }
+    .preview-check:hover { background: #e9ede8; }
+    .preview-btn { border: 0; border-radius: 7px; background: #25311d; color: white; min-height: 34px; padding: 7px 11px; font-size: 10px; font-weight: 800; cursor: pointer; }
+    .preview-btn.secondary { background: #e0e5df; color: #3c463a; }
+    .preview-btn:hover { filter: brightness(1.1); }
+    .preview-actions { display: flex; gap: 7px; }
+    .preview-actions > * { flex: 1; }
+    .preview-form output { display: block; font: 600 10px var(--mono); color: #587321; min-height: 14px; }
+    .preview-note { font-size: 9px; line-height: 1.45; color: #7b847d; margin-top: 12px; }
+    .theory-mini { margin-top: 16px; padding-top: 15px; border-top: 1px solid var(--line); }
+    .theory-mini strong { display: block; font: 600 9px var(--mono); color: var(--cyan); text-transform: uppercase; letter-spacing: .1em; margin-bottom: 6px; }
+    .theory-mini p { margin: 0; color: #939eae; font-size: 11px; line-height: 1.55; }
+
+    /* Code builder */
+    .file-tab { font: 10px var(--mono); color: #7f8a9a; }
+    .builder-body { padding: 16px; }
+    .code-editor { background: #0b0f16; border: 1px solid rgba(255,255,255,.075); border-radius: 11px; overflow-x: auto; padding: 11px 0; min-height: 180px; }
+    .code-line { display: grid; grid-template-columns: 34px minmax(max-content, 1fr); min-height: 31px; align-items: center; padding-right: 12px; }
+    .line-number { color: #394354; font: 10px var(--mono); text-align: right; padding-right: 11px; user-select: none; }
+    .line-content { font: 500 11px/1.65 var(--mono); color: #c4ccd8; white-space: pre; min-width: 0; }
+    .code-tag { color: #ff8ea4; }
+    .code-attr { color: #c4a8ff; }
+    .code-value { color: #bfe876; }
+    .drop-slot { display: inline-flex; vertical-align: middle; align-items: center; min-width: 130px; min-height: 27px; margin: 2px 3px; padding: 2px; border: 1px dashed #3b4658; border-radius: 6px; background: rgba(101,232,255,.025); color: #586476; cursor: pointer; transition: border .18s, background .18s, box-shadow .18s; white-space: normal; }
+    .drop-slot:empty::before, .slot-placeholder { content: "перетащите блок"; padding: 3px 8px; font: 9px var(--mono); color: #536071; }
+    .drop-slot.line-slot { display: flex; width: calc(100% - 6px); min-height: 31px; }
+    .drop-slot.drag-over, .token-pool.drag-over { border-color: var(--cyan); background: rgba(101,232,255,.09); box-shadow: 0 0 0 3px rgba(101,232,255,.06); }
+    .drop-slot.slot-selected-target { border-color: var(--lime); }
+    .drop-slot.is-wrong { border-color: var(--danger); background: rgba(255,112,133,.08); animation: shake .3s ease; }
+    .drop-slot.is-empty { border-color: var(--warning); background: rgba(255,201,102,.06); }
+    .drop-slot.is-right { border-color: rgba(131,238,173,.4); }
+    @keyframes shake { 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
+    .palette-label { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 16px 1px 8px; font: 600 9px var(--mono); color: #8c97a7; letter-spacing: .08em; text-transform: uppercase; }
+    .palette-label span:last-child { color: #5f6b7c; font-weight: 400; letter-spacing: 0; text-transform: none; }
+    .token-pool { min-height: 74px; border: 1px solid rgba(255,255,255,.07); background: rgba(255,255,255,.018); border-radius: 10px; padding: 9px; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 7px; transition: .2s; }
+    .pool-empty { color: #596576; font: 10px var(--mono); padding: 8px; }
+    .code-token { display: inline-flex; align-items: center; max-width: 100%; border: 1px solid #354053; border-bottom-color: #47556c; border-radius: 6px; background: #1a2230; color: #d8e0ec; padding: 6px 8px; font: 500 10px/1.45 var(--mono); cursor: grab; user-select: none; touch-action: none; transition: border-color .15s, background .15s, transform .15s, opacity .15s; overflow-wrap: anywhere; white-space: normal; }
+    .code-token::before { content: "⋮⋮"; color: #667286; letter-spacing: -2px; margin-right: 7px; font-size: 10px; }
+    .code-token:hover { border-color: #69778e; background: #202a3a; transform: translateY(-1px); }
+    .code-token.selected { border-color: var(--lime); background: rgba(200,255,88,.12); color: #e9ffc2; box-shadow: 0 0 0 2px rgba(200,255,88,.08); }
+    .drop-slot .code-token { width: 100%; border: 0; background: rgba(101,232,255,.07); color: #bfeef7; padding: 4px 6px; }
+    .drop-slot .code-token::before { color: #597983; }
+    .builder-complete .code-token { cursor: default; }
+    .builder-complete .code-token::before { content: ""; margin: 0; }
+    .drag-ghost { position: fixed !important; z-index: 1000; pointer-events: none; opacity: .93; transform: rotate(2deg) scale(1.02); box-shadow: 0 18px 50px rgba(0,0,0,.5); max-width: min(440px, 80vw); }
+    .dragging-source { opacity: .3; }
+    .hint-box, .feedback { margin-top: 12px; padding: 12px 13px; border-radius: 9px; font-size: 11px; line-height: 1.55; animation: enter .25s ease; }
+    .hint-box { color: #ead9ae; background: rgba(255,201,102,.07); border: 1px solid rgba(255,201,102,.18); }
+    .hint-box strong { color: var(--warning); }
+    .feedback.error { color: #ffb0bc; background: rgba(255,112,133,.07); border: 1px solid rgba(255,112,133,.18); }
+    .feedback.success { color: #b8f6cf; background: rgba(131,238,173,.07); border: 1px solid rgba(131,238,173,.2); }
+    .feedback strong { display: block; margin-bottom: 3px; }
+    .builder-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
+    .builder-actions .btn { min-height: 39px; font-size: 11px; padding: 0 13px; }
+    .builder-actions .check-btn { margin-left: auto; }
+    .score-penalty { font: 9px var(--mono); opacity: .65; }
+    .task-footer { margin-top: 20px; display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding-top: 18px; }
+    .task-footer .btn { min-width: 128px; }
+    .footer-hint { align-self: center; color: #596475; font: 9px var(--mono); }
+
+    /* Results */
+    #resultView { animation: enter .5s ease; }
+    .result-hero { display: grid; grid-template-columns: auto 1fr auto; gap: clamp(22px, 4vw, 50px); align-items: center; padding: clamp(24px, 4vw, 44px); border: 1px solid var(--line); border-radius: 22px; background: radial-gradient(circle at 10% 0, rgba(200,255,88,.08), transparent 45%), rgba(17,22,32,.9); overflow: hidden; position: relative; }
+    .grade-ring { --percent: 0; width: 156px; height: 156px; border-radius: 50%; background: conic-gradient(var(--lime) calc(var(--percent) * 1%), rgba(255,255,255,.07) 0); display: grid; place-items: center; position: relative; }
+    .grade-ring::before { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: #111620; }
+    .grade-ring-content { position: relative; text-align: center; }
+    .grade-ring-content strong { display: block; font: 600 65px/.9 var(--display); color: var(--lime); letter-spacing: -.08em; }
+    .grade-ring-content span { font: 9px var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .12em; }
+    .result-copy h1 { font: 600 clamp(27px, 3vw, 40px)/1.15 var(--display); letter-spacing: -.045em; margin: 8px 0 13px; }
+    .result-copy p { color: #a9b3c1; line-height: 1.6; font-size: 13px; margin: 0 0 15px; }
+    .result-copy output { display: block; color: #798596; font: 10px/1.6 var(--mono); max-width: 650px; }
+    .result-name { font: 600 12px var(--mono); color: var(--cyan); margin-bottom: 9px; }
+    .result-numbers { text-align: right; }
+    .result-numbers output { display: block; font: 600 28px var(--mono); }
+    .result-numbers span { color: var(--muted); font: 9px var(--mono); text-transform: uppercase; }
+    .result-numbers .result-time { margin-top: 17px; display: block; color: #d5dce5; font-size: 15px; }
+    .result-actions { display: flex; flex-wrap: wrap; gap: 9px; margin: 18px 0 25px; }
+    .breakdown-head { display: flex; align-items: end; justify-content: space-between; margin-bottom: 12px; }
+    .breakdown-head h2 { font: 600 17px var(--display); margin: 0; }
+    .breakdown-head span { color: var(--muted); font: 10px var(--mono); }
+    .breakdown { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .result-task { display: grid; grid-template-columns: 31px 1fr auto; gap: 11px; align-items: center; border: 1px solid var(--line); background: rgba(255,255,255,.025); border-radius: 11px; padding: 11px; cursor: pointer; text-align: left; transition: .2s; }
+    .result-task:hover { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.2); transform: translateY(-1px); }
+    .result-task .map-number { color: var(--success); }
+    .result-task strong { display: block; font-size: 11px; margin-bottom: 3px; }
+    .result-task small { display: block; color: var(--muted); font: 9px var(--mono); }
+    .result-task > b { font: 600 13px var(--mono); color: var(--lime); }
+    .result-task.pending { border-color: rgba(255,201,102,.17); }
+    .result-task.pending > b { color: var(--warning); }
+    .result-task.pending .map-number { color: var(--warning); border-color: rgba(255,201,102,.25); }
+
+    /* Modal, toast, effects */
+    .modal-backdrop { position: fixed; inset: 0; z-index: 90; background: rgba(3,5,8,.75); backdrop-filter: blur(8px); display: grid; place-items: center; padding: 20px; animation: fade .2s ease; }
+    @keyframes fade { from { opacity: 0; } }
+    .cheatsheet { width: min(850px, 100%); max-height: min(760px, 90vh); overflow: auto; border: 1px solid rgba(255,255,255,.15); border-radius: 20px; background: #121823; box-shadow: 0 40px 100px rgba(0,0,0,.5); }
+    .cheatsheet-head { position: sticky; top: 0; z-index: 2; background: rgba(18,24,35,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); padding: 20px 22px; display: flex; align-items: center; justify-content: space-between; }
+    .cheatsheet-head h2 { font: 600 19px var(--display); margin: 0; }
+    .cheatsheet-body { padding: 20px 22px 24px; }
+    .cheatsheet-intro { color: #a1acbb; font-size: 12px; line-height: 1.6; margin: 0 0 18px; }
+    .cheat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .cheat-item { padding: 12px; border: 1px solid var(--line); border-radius: 9px; background: rgba(255,255,255,.02); }
+    .cheat-item code { display: block; color: var(--lime); font: 500 11px var(--mono); margin-bottom: 5px; }
+    .cheat-item p { margin: 0; color: #a7b1bf; font-size: 11px; line-height: 1.5; }
+    .attribute-note { margin-top: 16px; padding: 13px; border-radius: 9px; background: rgba(101,232,255,.05); color: #a9c7cd; font-size: 11px; line-height: 1.6; }
+    .pending-card { width: min(570px, 100%); max-height: 90vh; overflow: auto; padding: clamp(22px, 4vw, 30px); border: 1px solid rgba(255,255,255,.16); border-radius: 20px; background: radial-gradient(circle at 0 0, rgba(200,255,88,.08), transparent 40%), #121823; box-shadow: 0 40px 100px rgba(0,0,0,.5); animation: enter .3s ease; }
+    .pending-top { display: flex; align-items: center; gap: 12px; }
+    .pending-icon { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 11px; color: var(--lime); border: 1px solid rgba(200,255,88,.28); background: rgba(200,255,88,.09); }
+    .pending-card h2 { font: 600 23px/1.2 var(--display); letter-spacing: -.035em; margin: 15px 0 10px; }
+    .pending-text { color: #aab4c2; font-size: 12px; line-height: 1.65; margin: 0 0 14px; }
+    .pending-list { display: grid; gap: 6px; max-height: 215px; overflow: auto; margin-bottom: 19px; }
+    .pending-item { display: flex; align-items: center; gap: 10px; width: 100%; padding: 9px 10px; border: 1px solid var(--line); border-radius: 9px; background: rgba(255,255,255,.025); color: #dbe2eb; font-size: 11px; text-align: left; cursor: pointer; transition: .2s; }
+    .pending-item:hover { border-color: rgba(200,255,88,.35); background: rgba(200,255,88,.05); }
+    .pending-item .map-number { color: var(--warning); border-color: rgba(255,201,102,.25); }
+    .pending-item b { margin-left: auto; color: var(--muted); font: 9px var(--mono); }
+    .pending-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pending-actions .btn { min-height: 41px; font-size: 11px; }
+    body.is-dragging, body.is-dragging * { cursor: grabbing !important; user-select: none !important; }
+    body.is-dragging .drop-slot { min-height: 34px; border-color: rgba(101,232,255,.36); background: rgba(101,232,255,.055); }
+    body.is-dragging .drop-slot.drag-over { border-style: solid; border-color: var(--cyan); background: rgba(101,232,255,.14); box-shadow: 0 0 0 3px rgba(101,232,255,.1), inset 0 0 22px rgba(101,232,255,.06); }
+    body.is-dragging .token-pool.drag-over { border-color: var(--cyan); background: rgba(101,232,255,.08); }
+    @media (max-width: 620px) { .pending-actions .btn { width: 100%; } }
+    #toastStack { position: fixed; z-index: 120; right: 20px; bottom: 20px; display: grid; gap: 8px; width: min(370px, calc(100vw - 40px)); pointer-events: none; }
+    .toast { padding: 13px 15px; border: 1px solid rgba(255,255,255,.15); border-left: 3px solid var(--cyan); border-radius: 10px; background: rgba(20,27,38,.96); box-shadow: 0 15px 40px rgba(0,0,0,.35); font-size: 12px; line-height: 1.45; animation: toastIn .3s ease both; }
+    .toast.success { border-left-color: var(--success); }
+    .toast.error { border-left-color: var(--danger); }
+    @keyframes toastIn { from { opacity: 0; transform: translateX(20px); } }
+    .confetti { position: fixed; z-index: 110; width: 8px; height: 13px; pointer-events: none; animation: confettiFall 1.5s cubic-bezier(.15,.7,.35,1) forwards; }
+    @keyframes confettiFall { to { transform: translate(var(--dx), 100vh) rotate(var(--rot)); opacity: 0; } }
+
+    @media (max-width: 1180px) {
+      .welcome-grid { grid-template-columns: 1fr 1fr; gap: 35px; }
+      .hero-visual { min-height: 550px; }
+      .game-layout { grid-template-columns: 190px minmax(0, 1fr); gap: 18px; }
+      .challenge-grid { grid-template-columns: 1fr; }
+      .preview-panel .preview-body { display: grid; grid-template-columns: .75fr 1.25fr; gap: 16px; }
+      .preview-panel .mission { margin: 0; }
+      .theory-mini { grid-column: 1/-1; margin-top: 0; }
+      .browser { min-height: 200px; }
+      .hud { gap: 12px; }
+    }
+    @media (max-width: 900px) {
+      #welcome { padding-top: 20px; }
+      .welcome-grid { grid-template-columns: 1fr; margin-top: 55px; }
+      .welcome-copy { max-width: 680px; }
+      .welcome-copy h1 { font-size: clamp(39px, 8vw, 66px); }
+      .hero-visual { min-height: 480px; width: min(650px, 100%); margin: 0 auto; }
+      .topbar { gap: 12px; }
+      .player-text, .hud-item.time-hud { display: none; }
+      .player { padding-right: 12px; }
+      .game-layout { grid-template-columns: 1fr; }
+      .task-sidebar { position: static; overflow: hidden; }
+      .sidebar-label, .grade-key { display: none; }
+      .task-map { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 5px; scrollbar-width: thin; }
+      .map-item { width: auto; flex: 0 0 auto; padding: 6px; }
+      .map-name, .map-score { display: none; }
+      .map-number { width: 32px; height: 32px; }
+      .result-hero { grid-template-columns: auto 1fr; }
+      .result-numbers { grid-column: 1/-1; display: flex; gap: 30px; text-align: left; border-top: 1px solid var(--line); padding-top: 17px; }
+      .result-numbers .result-time { margin-top: 0; }
+    }
+    @media (max-width: 620px) {
+      .lesson-pill { display: none; }
+      #welcome { padding-left: 16px; padding-right: 16px; }
+      .welcome-grid { margin-top: 38px; }
+      .welcome-copy h1 { font-size: 37px; }
+      .profile-form { grid-template-columns: 1fr; padding: 16px; }
+      .profile-form > * { grid-column: 1 !important; }
+      .hero-visual { min-height: 390px; }
+      .hero-photo-wrap { inset: 3% 0 8% 4%; }
+      .floating-tag.t3 { display: none; }
+      .floating-tag.t1 { right: 0; }
+      .floating-tag.t2 { left: 0; }
+      .mock-form { left: 0; padding: 17px; }
+      .topbar { height: 66px; padding: 0 12px; }
+      .topbar .brand small, .topbar .brand > span:last-child { display: none; }
+      .topbar .brand { margin-right: auto; }
+      .brand-mark { width: 34px; height: 34px; }
+      .player { display: none; }
+      .hud-item:first-child { display: none; }
+      .hud-item strong { font-size: 12px; }
+      .top-actions .btn { width: 37px; padding: 0; }
+      .top-actions .btn span { display: none; }
+      .game-layout { padding: 17px 12px 0; }
+      .task-heading { grid-template-columns: 1fr; }
+      .task-number-big { display: none; }
+      .task-heading h1 { font-size: 25px; }
+      .preview-panel .preview-body { display: block; padding: 15px; }
+      .preview-panel .mission { margin-bottom: 15px; }
+      .theory-mini { margin-top: 15px; }
+      .builder-body { padding: 11px; }
+      .code-line { grid-template-columns: 27px minmax(max-content, 1fr); }
+      .line-number { padding-right: 8px; }
+      .line-content { font-size: 10px; }
+      .code-token { font-size: 9px; }
+      .builder-actions .check-btn { margin-left: 0; width: 100%; }
+      .footer-hint { display: none; }
+      .task-footer .btn { min-width: 0; flex: 1; }
+      .result-hero { grid-template-columns: 1fr; text-align: center; padding: 25px 18px; }
+      .grade-ring { margin: 0 auto; width: 135px; height: 135px; }
+      .result-numbers { justify-content: center; text-align: center; }
+      .result-actions .btn { flex: 1 1 45%; }
+      .breakdown { grid-template-columns: 1fr; }
+      .breakdown-head span { display: none; }
+      .cheat-grid { grid-template-columns: 1fr; }
+      #toastStack { right: 12px; bottom: 12px; width: calc(100vw - 24px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+    @media print {
+      body { background: white; color: black; }
+      .ambient, .topbar, .task-sidebar, .result-actions, #toastStack { display: none !important; }
+      .game-layout { display: block; padding: 0; }
+      .result-hero, .result-task { color: black; background: white; border-color: #bbb; box-shadow: none; }
+      .result-copy p, .result-name, .result-numbers span, .result-task small { color: #444; }
+      .grade-ring { background: white; border: 4px solid #222; }
+      .grade-ring::before { background: white; }
+      .grade-ring-content strong, .result-task > b { color: black; }
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5m6 6-6-6 6-6"></path></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M8 21H3v-5m13 5h5v-5"></path></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5zm16 0A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5z"></path></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 9-3 3 3 3m8-6 3 3-3 3m-2-9-4 12"></path></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4m-2-19a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"></path></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5"></path></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2m-12-4h12v7H6z"></path></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"></path></symbol>
+  </svg>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="orb one"></div><div class="orb two"></div><div class="orb three"></div>
+  </div>
+
+  <section id="welcome" class="screen">
+    <nav class="welcome-nav" aria-label="Верхняя навигация">
+      <div class="brand"><span class="brand-mark">&lt;/&gt;</span><span>FORM LAB<small>HTML ACADEMY / 01</small></span></div>
+      <div class="lesson-pill"><i></i>Интерактивный урок · Элементы форм</div>
+    </nav>
+    <div class="welcome-grid">
+      <div class="welcome-copy">
+        <div class="eyebrow">Код, который можно потрогать</div>
+        <h1>Собери форму.<br><span>Проверь себя.</span></h1>
+        <p class="welcome-lead">10 практических миссий по HTML-формам. Перетаскивайте блоки кода, тестируйте элементы на живых макетах и получите оценку от 2 до 5.</p>
+        <div class="welcome-stats">
+          <span class="stat-chip">10 заданий</span><span class="stat-chip">1000 баллов</span><span class="stat-chip">12 элементов</span><span class="stat-chip">Прогресс сохраняется</span>
+        </div>
+        <form id="profileForm" class="profile-form">
+          <div class="form-title">Представьтесь перед началом</div>
+          <label class="field"><span>Фамилия</span><input class="text-control" id="surname" name="surname" type="text" autocomplete="family-name" placeholder="Иванов" minlength="2" maxlength="40" required=""></label>
+          <label class="field"><span>Имя</span><input class="text-control" id="firstName" name="firstName" type="text" autocomplete="given-name" placeholder="Алексей" minlength="2" maxlength="40" required=""></label>
+          <div id="profileError" class="profile-error" role="alert"></div>
+          <button class="btn btn-primary" type="submit"><span id="startLabel">Начать тренировку</span><svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+          <div id="resumeNote" class="resume-note hidden"><span>Найден сохранённый прогресс</span><button id="clearSave" class="text-btn" type="button">Удалить и начать заново</button></div>
+        </form>
+      </div>
+      <div class="hero-visual" aria-label="Обучение созданию HTML-форм">
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="./pexels-photo-4974915.jpeg" alt="Ученик работает с кодом на ноутбуке" fetchpriority="high">
+          <a class="photo-credit" href="https://www.pexels.com/ru-ru/photo/4974915/" target="_blank" rel="noopener">Фото: olia danilevich / Pexels</a>
+        </div>
+        <div class="floating-tag t1">&lt;input type="text"&gt;</div>
+        <div class="floating-tag t2">&lt;form&gt;</div>
+        <div class="floating-tag t3">&lt;select&gt;</div>
+        <div class="mock-form" aria-hidden="true">
+          <div class="mock-head"><strong>Регистрация</strong><span class="window-dots"><i></i><i></i><i></i></span></div>
+          <label class="preview-label">Имя участника</label>
+          <div class="mock-line active">Алексей<span class="mock-cursor"></span></div>
+          <label class="preview-label">Город</label>
+          <div class="mock-line">Выберите из списка</div>
+          <div class="mock-submit">Собрать код →</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="game" class="screen hidden">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">&lt;/&gt;</span><span>FORM LAB<small>ТРЕНАЖЁР ФОРМ</small></span></div>
+      <div class="player"><div id="avatar" class="avatar">УЧ</div><div class="player-text"><strong id="playerName">Ученик</strong><span>HTML · УРОВЕНЬ 01</span></div></div>
+      <div class="hud">
+        <div class="hud-item"><span>Баллы</span><strong id="hudScore">0 <em>/ 1000</em></strong></div>
+        <div class="hud-item"><span>Решено</span><strong id="hudDone">0 <em>/ 10</em></strong></div>
+        <div class="hud-item time-hud"><span>Время</span><strong id="hudTime">00:00</strong></div>
+      </div>
+      <div class="top-actions">
+        <button id="helpBtn" class="btn btn-ghost" type="button" title="Открыть шпаргалку"><svg class="icon icon-sm"><use href="#i-book"></use></svg><span>Справка</span></button>
+        <button id="fullscreenBtn" class="btn btn-ghost" type="button" title="На весь экран"><svg class="icon icon-sm"><use href="#i-expand"></use></svg><span id="fullscreenLabel">Во весь экран</span></button>
+      </div>
+    </header>
+
+    <main class="game-layout">
+      <aside class="task-sidebar">
+        <div class="sidebar-label"><span>Маршрут урока</span><span id="sidePercent">0%</span></div>
+        <nav id="taskMap" class="task-map" aria-label="Задания"></nav>
+        <div class="grade-key">
+          <p>Шкала оценки</p>
+          <div class="grade-row"><span>5 · Отлично</span><b>900–1000</b></div>
+          <div class="grade-row"><span>4 · Хорошо</span><b>750–899</b></div>
+          <div class="grade-row"><span>3 · Удовлетворительно</span><b>550–749</b></div>
+          <div class="grade-row"><span>2 · Повторить</span><b>0–549</b></div>
+        </div>
+      </aside>
+
+      <section class="workspace">
+        <div class="overall-progress" aria-label="Общий прогресс"><div id="progressFill"></div></div>
+        <div id="playView">
+          <div class="task-heading">
+            <div>
+              <div id="taskEyebrow" class="eyebrow">Задание 01 / 10</div>
+              <h1 id="taskTitle" tabindex="-1"></h1>
+              <p id="taskScenario" class="task-scenario"></p>
+              <div id="taskTags" class="tag-list"></div>
+            </div>
+            <div id="taskNumberBig" class="task-number-big">01</div>
+          </div>
+
+          <div class="challenge-grid">
+            <section class="panel preview-panel">
+              <div class="panel-head"><div class="panel-title"><svg class="icon icon-sm"><use href="#i-eye"></use></svg>Живой макет</div><span class="live-badge">INTERACTIVE</span></div>
+              <div class="preview-body">
+                <div id="missionText" class="mission"></div>
+                <div>
+                  <div class="browser">
+                    <div class="browser-bar"><span class="window-dots"><i></i><i></i><i></i></span><div class="browser-url">localhost / form-lab</div></div>
+                    <div id="previewRoot" class="preview-page"></div>
+                  </div>
+                  <div id="previewNote" class="preview-note"></div>
+                </div>
+                <div class="theory-mini"><strong>Зачем это нужно</strong><p id="theoryText"></p></div>
+              </div>
+            </section>
+
+            <section class="panel builder-panel">
+              <div class="panel-head"><div class="panel-title"><svg class="icon icon-sm"><use href="#i-code"></use></svg>Конструктор кода</div><span class="file-tab">index.html</span></div>
+              <div id="builderBody" class="builder-body">
+                <div id="codeEditor" class="code-editor" aria-label="Шаблон кода"></div>
+                <div class="palette-label"><span>Блоки кода</span><span>перетащите или выберите кликом</span></div>
+                <div id="tokenPool" class="token-pool" aria-label="Доступные блоки"></div>
+                <div id="hintBox" class="hint-box hidden"></div>
+                <div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>
+                <div class="builder-actions">
+                  <button id="hintBtn" class="btn btn-ghost" type="button"><svg class="icon icon-sm"><use href="#i-bulb"></use></svg>Подсказка <span class="score-penalty">−15</span></button>
+                  <button id="resetTaskBtn" class="btn btn-ghost" type="button"><svg class="icon icon-sm"><use href="#i-reset"></use></svg>Сбросить</button>
+                  <button id="checkBtn" class="btn btn-primary check-btn" type="button"><svg class="icon icon-sm"><use href="#i-check"></use></svg>Проверить код</button>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <div class="task-footer">
+            <button id="backBtn" class="btn" type="button"><svg class="icon"><use href="#i-arrow-left"></use></svg>Назад</button>
+            <span class="footer-hint"><span class="kbd">Alt</span> + <span class="kbd">←</span> <span class="kbd">→</span> для навигации</span>
+            <button id="nextBtn" class="btn btn-primary" type="button"><span id="nextLabel">Вперёд</span><svg class="icon"><use href="#i-arrow-right"></use></svg></button>
+          </div>
+        </div>
+
+        <div id="resultView" class="hidden">
+          <div class="result-hero">
+            <div id="gradeRing" class="grade-ring"><div class="grade-ring-content"><strong id="finalGrade">5</strong><span>ваша оценка</span></div></div>
+            <div class="result-copy"><div class="eyebrow">Тренировка завершена</div><h1 id="resultTitle">Отличная работа!</h1><div id="resultName" class="result-name"></div><p id="resultDescription"></p><output id="verdictOutput"></output></div>
+            <div class="result-numbers"><div><output id="finalScore">0 / 1000</output><span>итоговый балл</span></div><div><span id="resultTime" class="result-time">00:00</span><span>время прохождения</span></div></div>
+          </div>
+          <div class="result-actions">
+            <button id="reviewBtn" class="btn btn-primary" type="button"><svg class="icon icon-sm"><use href="#i-book"></use></svg>Разобрать решения</button>
+            <button id="restartBtn" class="btn" type="button"><svg class="icon icon-sm"><use href="#i-reset"></use></svg>Пройти заново</button>
+            <button id="copyResultBtn" class="btn" type="button"><svg class="icon icon-sm"><use href="#i-copy"></use></svg>Скопировать результат</button>
+            <button id="printResultBtn" class="btn" type="button"><svg class="icon icon-sm"><use href="#i-print"></use></svg>Печать</button>
+          </div>
+          <div class="breakdown-head"><h2>Результаты по заданиям</h2><span>Нажмите на задание, чтобы увидеть решение</span></div>
+          <div id="breakdown" class="breakdown"></div>
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <div id="helpModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+    <div class="cheatsheet">
+      <div class="cheatsheet-head"><h2 id="helpTitle">Шпаргалка по формам</h2><button id="closeHelpBtn" class="btn btn-ghost" type="button" aria-label="Закрыть справку"><svg class="icon"><use href="#i-close"></use></svg></button></div>
+      <div class="cheatsheet-body"><p class="cheatsheet-intro">Форма собирает данные пользователя. Подписи помогают понять назначение полей, списки ограничивают варианты, а кнопки отправляют данные или возвращают форму к исходному состоянию.</p><div id="cheatGrid" class="cheat-grid"><div class="cheat-item"><code>&lt;form&gt;</code><p>Контейнер формы, объединяющий поля и кнопки.</p></div><div class="cheat-item"><code>&lt;input&gt;</code><p>Поле различного типа: text, radio, checkbox, submit или reset.</p></div><div class="cheat-item"><code>&lt;button&gt;</code><p>Кликабельная кнопка внутри формы.</p></div><div class="cheat-item"><code>&lt;select&gt;</code><p>Выпадающий или прокручиваемый список; multiple включает множественный выбор.</p></div><div class="cheat-item"><code>&lt;option&gt;</code><p>Отдельный пункт списка select или вариант datalist.</p></div><div class="cheat-item"><code>&lt;optgroup&gt;</code><p>Смысловая группа пунктов с названием в атрибуте label.</p></div><div class="cheat-item"><code>&lt;datalist&gt;</code><p>Список готовых подсказок для текстового input.</p></div><div class="cheat-item"><code>&lt;textarea&gt;</code><p>Многострочная текстовая область с закрывающим тегом.</p></div><div class="cheat-item"><code>&lt;label&gt;</code><p>Подпись поля; for связывает её с id элемента.</p></div><div class="cheat-item"><code>&lt;fieldset&gt;</code><p>Группа связанных по смыслу полей формы.</p></div><div class="cheat-item"><code>&lt;legend&gt;</code><p>Название группы fieldset.</p></div><div class="cheat-item"><code>&lt;output&gt;</code><p>Элемент для результата вычислений или действия пользователя.</p></div></div><div class="attribute-note"><strong>Дополнительно в миссиях:</strong> id и for связывают label с полем; name задаёт имя данных и объединяет radio; value содержит значение; rows задаёт высоту textarea; size — число видимых строк select; multiple разрешает несколько вариантов; list связывает input с datalist.</div></div>
+    </div>
+  </div>
+  <div id="pendingModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pendingTitle">
+    <div class="pending-card">
+      <div class="pending-top"><span class="pending-icon"><svg class="icon"><use href="#i-check"></use></svg></span><span class="eyebrow">Маршрут почти пройден</span></div>
+      <h2 id="pendingTitle">Есть непроверенные задания</h2>
+      <p id="pendingText" class="pending-text"></p>
+      <div id="pendingList" class="pending-list"></div>
+      <div class="pending-actions">
+        <button id="continuePendingBtn" class="btn btn-primary" type="button">Вернуться к незавершённому</button>
+        <button id="finishAnywayBtn" class="btn" type="button">Завершить с текущими баллами</button>
+        <button id="closePendingBtn" class="btn btn-ghost" type="button">Остаться здесь</button>
+      </div>
+    </div>
+  </div>
+  <div id="toastStack" aria-live="polite"></div>
+
+  <script>
+    const TASKS = [
+      {
+        id: 1,
+        title: "Каркас формы",
+        tags: ["<form>", "<input>", "<button>"],
+        scenario: "Клуб программирования открывает набор. Соберите простейшую форму регистрации с именем и кнопкой.",
+        mission: "Расставьте пять строк сверху вниз: контейнер form, подпись, текстовое поле, кнопка и закрывающий form.",
+        theory: "Элемент form — контейнер всех полей. Одинарный input не требует закрывающего тега, а button создаёт кликабельную кнопку.",
+        hint: "Сначала откройте контейнер <form>, а в самом конце закройте его. Поле и кнопка находятся внутри.",
+        explanation: "Верно: подпись, поле и кнопка вложены в form. У input нет закрывающего тега.",
+        template: "[[open]]\n[[label]]\n[[input]]\n[[button]]\n[[close]]",
+        tokens: [
+          ["open", "<form>"], ["label", "<label for=\"nick\">Позывной</label>"], ["input", "<input type=\"text\" id=\"nick\" name=\"nick\">"], ["button", "<button>Присоединиться</button>"], ["close", "</form>"],
+          ["wrong1", "</input>"], ["wrong2", "<textarea>Присоединиться</textarea>"]
+        ],
+        answers: { open: ["open"], label: ["label"], input: ["input"], button: ["button"], close: ["close"] },
+        note: "Нажмите кнопку на макете: в учебном превью данные никуда не отправляются.",
+        preview: `<div class="preview-page-inner"><h3>Вступить в клуб</h3><p class="preview-sub">Первый шаг — познакомиться</p><form class="preview-form"><label for="demoNick">Позывной</label><input id="demoNick" type="text" placeholder="Например, CodeFox"><button class="preview-btn" type="submit">Присоединиться</button></form></div>`
+      },
+      {
+        id: 2,
+        title: "Поле с понятной подписью",
+        tags: ["<label>", "type=\"text\"", "id + for"],
+        scenario: "В анкете участника олимпиады поле потеряло подпись. Восстановите связь между текстом и текстовым полем.",
+        mission: "Выберите два верных блока. Значение for у label должно совпадать с id у input.",
+        theory: "label объясняет назначение поля. Атрибуты for и id связывают их: щелчок по подписи активирует input. type=\"text\" создаёт однострочное поле.",
+        hint: "Ищите label с for=\"student\" и input с таким же id=\"student\".",
+        explanation: "Связь for=\"student\" и id=\"student\" работает: подпись относится именно к этому полю.",
+        template: "<form>\n  [[label]]\n  [[input]]\n</form>",
+        tokens: [
+          ["label", "<label for=\"student\">Имя участника</label>"], ["input", "<input type=\"text\" id=\"student\" name=\"name\">"],
+          ["wrongLabel", "<label for=\"surname\">Имя участника</label>"], ["wrongRadio", "<input type=\"radio\" id=\"student\" name=\"name\">"], ["wrongArea", "<textarea id=\"student\">Имя</textarea>"]
+        ],
+        answers: { label: ["label"], input: ["input"] },
+        note: "Кликните по подписи «Имя участника» — курсор появится в связанном поле.",
+        preview: `<h3>Анкета олимпиады</h3><p class="preview-sub">Расскажите, как к вам обращаться</p><form class="preview-form"><label for="demoStudent">Имя участника</label><input id="demoStudent" type="text" placeholder="Введите имя"><output id="previewNameOut">Поле пока пустое</output></form>`
+      },
+      {
+        id: 3,
+        title: "Отзыв без границ",
+        tags: ["<textarea>", "rows", "name"],
+        scenario: "Читателям книжного клуба нужно оставить развёрнутый отзыв. Одной строки явно недостаточно.",
+        mission: "Вставьте открывающий и закрывающий теги многострочной текстовой области. Внутри уже есть текст-подсказка.",
+        theory: "В отличие от input, textarea имеет закрывающий тег. Текст между тегами становится начальным содержимым, rows задаёт видимую высоту.",
+        hint: "Нужна парная конструкция: <textarea ...> в начале и </textarea> в конце.",
+        explanation: "Textarea собрана как парный элемент. Теперь отзыв можно переносить на новые строки.",
+        template: "<form>\n  <label for=\"review\">Ваш отзыв</label>\n  [[open]]\n  Расскажите о книге...\n  [[close]]\n  <button>Отправить отзыв</button>\n</form>",
+        tokens: [
+          ["open", "<textarea id=\"review\" name=\"review\" rows=\"4\">"], ["close", "</textarea>"],
+          ["wrongInput", "<input type=\"text\" id=\"review\" name=\"review\">"], ["wrongClose", "</input>"], ["wrongSelect", "<select name=\"review\">"]
+        ],
+        answers: { open: ["open"], close: ["close"] },
+        note: "Введите текст и нажмите Enter внутри области. Счётчик символов обновляется сразу.",
+        preview: `<h3>Книжный клуб</h3><p class="preview-sub">Что запомнилось в прочитанном?</p><form class="preview-form"><label for="demoReview">Ваш отзыв</label><textarea id="demoReview" rows="4" maxlength="180" placeholder="Мне понравилось..."></textarea><output id="reviewCount">0 / 180 символов</output><button class="preview-btn" type="submit">Отправить отзыв</button></form>`
+      },
+      {
+        id: 4,
+        title: "Только один маршрут",
+        tags: ["type=\"radio\"", "name", "value"],
+        scenario: "Покупатель выбирает способ получения заказа. Одновременно забрать заказ из пункта и отправить курьером нельзя.",
+        mission: "Соберите три переключателя с одинаковым name=\"delivery\", но разными value.",
+        theory: "Radio с общим name образуют группу: выбор нового варианта снимает предыдущий. value определяет значение выбранного варианта.",
+        hint: "Во всех трёх строках должно быть type=\"radio\" и name=\"delivery\". Отличаются только value и видимый текст.",
+        explanation: "Общее name объединило переключатели в одну группу. Теперь активен только один способ доставки.",
+        template: "<fieldset>\n  <legend>Способ получения</legend>\n  [[courier]]\n  [[pickup]]\n  [[post]]\n</fieldset>",
+        tokens: [
+          ["courier", "<input type=\"radio\" name=\"delivery\" value=\"courier\"> Курьером"], ["pickup", "<input type=\"radio\" name=\"delivery\" value=\"pickup\"> Самовывоз"], ["post", "<input type=\"radio\" name=\"delivery\" value=\"post\"> Почтой"],
+          ["wrongName", "<input type=\"radio\" name=\"post\" value=\"post\"> Почтой"], ["wrongCheck", "<input type=\"checkbox\" name=\"delivery\" value=\"pickup\"> Самовывоз"], ["wrongText", "<input type=\"text\" name=\"delivery\" value=\"courier\"> Курьером"]
+        ],
+        answers: { courier: ["courier"], pickup: ["pickup"], post: ["post"] },
+        note: "Попереключайте варианты: предыдущий выбор снимается автоматически.",
+        preview: `<h3>Способ получения</h3><p class="preview-sub">Выберите один вариант</p><form class="preview-form"><fieldset><legend>Доставка</legend><label class="preview-check"><input type="radio" name="demoDelivery" value="Курьером" checked>Курьером</label><label class="preview-check"><input type="radio" name="demoDelivery" value="Самовывоз">Самовывоз</label><label class="preview-check"><input type="radio" name="demoDelivery" value="Почтой">Почтой</label></fieldset><output id="deliveryOut">Выбрано: Курьером</output></form>`
+      },
+      {
+        id: 5,
+        title: "Можно всё и сразу",
+        tags: ["type=\"checkbox\"", "name", "value"],
+        scenario: "В день открытых дверей ученик может записаться на несколько мастер-классов. Ограничивать выбор одним вариантом не нужно.",
+        mission: "Подберите три независимых флажка для направлений: веб-дизайн, робототехника и 3D-моделирование.",
+        theory: "Checkbox работает независимо: каждый можно включить или выключить. Одинаковое name позволяет передать выбранные значения как одну тематическую группу.",
+        hint: "Здесь нужен type=\"checkbox\", а не radio: у ученика может быть сразу несколько интересов.",
+        explanation: "Все три checkbox независимы. Можно выбрать одно, несколько или ни одного направления.",
+        template: "<fieldset>\n  <legend>Мастер-классы</legend>\n  [[web]]\n  [[robot]]\n  [[model]]\n</fieldset>",
+        tokens: [
+          ["web", "<input type=\"checkbox\" name=\"club\" value=\"web\"> Веб-дизайн"], ["robot", "<input type=\"checkbox\" name=\"club\" value=\"robot\"> Робототехника"], ["model", "<input type=\"checkbox\" name=\"club\" value=\"3d\"> 3D-моделирование"],
+          ["wrongWeb", "<input type=\"radio\" name=\"club\" value=\"web\"> Веб-дизайн"], ["wrongRobot", "<input type=\"text\" name=\"club\" value=\"robot\"> Робототехника"], ["wrongButton", "<button>3D-моделирование</button>"]
+        ],
+        answers: { web: ["web"], robot: ["robot"], model: ["model"] },
+        note: "Отметьте несколько направлений и понаблюдайте за счётчиком выбора.",
+        preview: `<h3>День открытых дверей</h3><p class="preview-sub">Можно выбрать несколько занятий</p><form class="preview-form"><fieldset><legend>Мастер-классы</legend><label class="preview-check"><input type="checkbox" name="demoClub" value="Веб-дизайн">Веб-дизайн</label><label class="preview-check"><input type="checkbox" name="demoClub" value="Робототехника">Робототехника</label><label class="preview-check"><input type="checkbox" name="demoClub" value="3D-моделирование">3D-моделирование</label></fieldset><output id="clubCount">Выбрано: 0</output></form>`
+      },
+      {
+        id: 6,
+        title: "Город в списке",
+        tags: ["<select>", "<option>"],
+        scenario: "Для доставки учебных материалов нужен компактный список городов. Все варианты должны идти по алфавиту.",
+        mission: "Добавьте открывающий select, три option в алфавитном порядке и закрывающий select.",
+        theory: "select создаёт выпадающий список, а каждый option — его пункт. Так пользователь выбирает значение, не вводя его вручную.",
+        hint: "По алфавиту: Казань, Москва, Санкт-Петербург. Список начинается с <select> и завершается </select>.",
+        explanation: "Список собран, а пункты упорядочены. Каждый option становится отдельным вариантом выбора.",
+        template: "<label for=\"city\">Город</label>\n[[open]]\n  [[kazan]]\n  [[moscow]]\n  [[spb]]\n[[close]]",
+        tokens: [
+          ["open", "<select id=\"city\" name=\"city\">"], ["kazan", "<option>Казань</option>"], ["moscow", "<option>Москва</option>"], ["spb", "<option>Санкт-Петербург</option>"], ["close", "</select>"],
+          ["wrongInput", "<input type=\"text\" name=\"city\">"], ["wrongClose", "</input>"]
+        ],
+        answers: { open: ["open"], kazan: ["kazan"], moscow: ["moscow"], spb: ["spb"], close: ["close"] },
+        note: "Откройте список и смените город. Выбранное значение появится под формой.",
+        preview: `<h3>Доставка материалов</h3><p class="preview-sub">Куда отправить посылку?</p><form class="preview-form"><label for="demoCity">Город</label><select id="demoCity" name="city"><option>Казань</option><option>Москва</option><option>Санкт-Петербург</option></select><output id="cityOut">Выбрано: Казань</output><button class="preview-btn" type="submit">Подтвердить</button></form>`
+      },
+      {
+        id: 7,
+        title: "Список без потайных строк",
+        tags: ["size=\"4\"", "multiple", "<select>"],
+        scenario: "Ученик собирает индивидуальный учебный план. Нужно видеть сразу четыре курса и выбирать несколько направлений.",
+        mission: "Выберите единственный открывающий тег, который показывает 4 строки и разрешает множественный выбор.",
+        theory: "Атрибут size задаёт число видимых строк прокручиваемого списка. multiple позволяет выбрать несколько option одновременно.",
+        hint: "Оба атрибута должны быть внутри одного <select>: size=\"4\" и multiple.",
+        explanation: "Size=\"4\" раскрыл список на четыре строки, а multiple включил множественный выбор.",
+        template: "<label for=\"courses\">Курсы</label>\n[[select]]\n  <option>HTML и CSS</option>\n  <option>JavaScript</option>\n  <option>Python</option>\n  <option>3D-моделирование</option>\n  <option>Робототехника</option>\n</select>",
+        tokens: [
+          ["select", "<select id=\"courses\" name=\"courses\" size=\"4\" multiple>"], ["wrongSingle", "<select id=\"courses\" name=\"courses\" size=\"1\">"], ["wrongNoMulti", "<select id=\"courses\" name=\"courses\" size=\"4\">"], ["wrongData", "<datalist id=\"courses\" size=\"4\">"], ["wrongArea", "<textarea id=\"courses\" rows=\"4\">"]
+        ],
+        answers: { select: ["select"] },
+        note: "Для нескольких вариантов удерживайте Ctrl (Windows) или Cmd (Mac). На сенсорном экране выбор зависит от браузера.",
+        preview: `<h3>Мой учебный план</h3><p class="preview-sub">Видно четыре строки, список прокручивается</p><form class="preview-form"><label for="demoCourses">Курсы</label><select id="demoCourses" size="4" multiple><option>HTML и CSS</option><option>JavaScript</option><option>Python</option><option>3D-моделирование</option><option>Робототехника</option></select><output id="courseOut">Выбрано курсов: 0</output></form>`
+      },
+      {
+        id: 8,
+        title: "Порядок в каталоге",
+        tags: ["<optgroup>", "label", "<option>"],
+        scenario: "В каталоге курсов появилось много направлений. Сгруппируйте их, чтобы ученику не пришлось искать нужный пункт среди всех подряд.",
+        mission: "Вставьте две смысловые группы optgroup с точными подписями «Программирование» и «Дизайн».",
+        theory: "optgroup создаёт смысловую группу пунктов. Его атрибут label задаёт видимое название группы внутри select.",
+        hint: "Frontend и Backend относятся к программированию, а Графический и UX/UI — к дизайну.",
+        explanation: "Каталог разделён на две понятные группы. Закрывающие </optgroup> завершают каждую группу.",
+        template: "<select id=\"track\" name=\"track\">\n  [[dev]]\n    <option>Frontend</option>\n    <option>Backend</option>\n  </optgroup>\n  [[design]]\n    <option>Графический</option>\n    <option>UX/UI</option>\n  </optgroup>\n</select>",
+        tokens: [
+          ["dev", "<optgroup label=\"Программирование\">"], ["design", "<optgroup label=\"Дизайн\">"], ["wrongDev", "<optgroup name=\"Программирование\">"], ["wrongDesign", "<optgroup>Дизайн"], ["wrongOption", "<option label=\"Программирование\">"], ["wrongData", "<datalist label=\"Дизайн\">"]
+        ],
+        answers: { dev: ["dev"], design: ["design"] },
+        note: "Откройте выпадающий список: названия групп выделяются и не выбираются как обычные курсы.",
+        preview: `<h3>Каталог направлений</h3><p class="preview-sub">Два направления — четыре курса</p><form class="preview-form"><label for="demoTrack">Выберите курс</label><select id="demoTrack"><optgroup label="Программирование"><option>Frontend</option><option>Backend</option></optgroup><optgroup label="Дизайн"><option>Графический</option><option>UX/UI</option></optgroup></select><output id="trackOut">Выбрано: Frontend</output></form>`
+      },
+      {
+        id: 9,
+        title: "Подсказки без ограничений",
+        tags: ["<datalist>", "list", "<option>"],
+        scenario: "Автор статьи указывает любимый редактор кода. Сервис предлагает популярные варианты, но разрешает вписать и свой.",
+        mission: "Свяжите текстовый input с datalist: значение list у поля должно совпадать с id списка editor-list.",
+        theory: "datalist содержит предопределённые варианты для input. В отличие от select, пользователь может ввести собственное значение.",
+        hint: "Нужны <input ... list=\"editor-list\"> и <datalist id=\"editor-list\">. Именно эта пара связывает элементы.",
+        explanation: "Атрибут list указал полю, откуда брать подсказки. При этом свободный ввод сохранился.",
+        template: "<label for=\"editor\">Редактор кода</label>\n[[input]]\n[[list]]\n  <option value=\"VS Code\"></option>\n  <option value=\"Sublime Text\"></option>\n  <option value=\"Notepad++\"></option>\n</datalist>",
+        tokens: [
+          ["input", "<input type=\"text\" id=\"editor\" list=\"editor-list\">"], ["list", "<datalist id=\"editor-list\">"], ["wrongInput", "<input type=\"text\" id=\"editor\">"], ["wrongSelect", "<select id=\"editor-list\">"], ["wrongList", "<datalist id=\"editors\">"], ["wrongArea", "<textarea list=\"editor-list\">"]
+        ],
+        answers: { input: ["input"], list: ["list"] },
+        note: "Начните вводить «S» или откройте подсказки. Можно также написать название своего редактора.",
+        preview: `<h3>Инструмент автора</h3><p class="preview-sub">Готовые варианты или свой ответ</p><form class="preview-form"><label for="demoEditor">Редактор кода</label><input id="demoEditor" type="text" list="demo-editor-list" placeholder="Начните вводить..."><datalist id="demo-editor-list"><option value="VS Code"></option><option value="Sublime Text"></option><option value="Notepad++"></option></datalist><output id="editorOut">Введите или выберите редактор</output><button class="preview-btn" type="submit">Сохранить</button></form>`
+      },
+      {
+        id: 10,
+        title: "Финал: форма заказа",
+        tags: ["<fieldset>", "<legend>", "<output>", "submit + reset"],
+        scenario: "Соберите форму заказа билетов: логическую группу с названием, результат вычисления и обе важные кнопки.",
+        mission: "Заполните пять мест: fieldset, legend, output для итоговой суммы, input type=\"submit\" и input type=\"reset\".",
+        theory: "fieldset группирует поля, legend называет группу, output показывает результат вычислений. Submit отправляет форму, reset возвращает исходные значения.",
+        hint: "Сначала группа и её название. После вычисляемого результата идут кнопки: submit для оформления, reset для сброса.",
+        explanation: "Финальная форма завершена: группа имеет имя, output хранит итог, а submit и reset выполняют разные действия.",
+        template: "<form id=\"order\">\n  [[fieldset]]\n    [[legend]]\n    <label for=\"count\">Количество билетов</label>\n    <input type=\"text\" id=\"count\" name=\"count\" value=\"2\">\n    Итого: [[output]]\n    [[submit]]\n    [[reset]]\n  </fieldset>\n</form>",
+        tokens: [
+          ["fieldset", "<fieldset>"], ["legend", "<legend>Билеты на выставку</legend>"], ["output", "<output id=\"total\" name=\"total\">200 ₽</output>"], ["submit", "<input type=\"submit\" value=\"Оформить\">"], ["reset", "<input type=\"reset\" value=\"Сбросить\">"],
+          ["wrongLegend", "<label>Билеты на выставку</label>"], ["wrongOutput", "<input type=\"text\" value=\"200 ₽\">"], ["wrongSubmit", "<input type=\"reset\" value=\"Оформить\">"], ["wrongClose", "</input>"]
+        ],
+        answers: { fieldset: ["fieldset"], legend: ["legend"], output: ["output"], submit: ["submit"], reset: ["reset"] },
+        note: "Измените количество: output пересчитает сумму. «Сбросить» вернёт исходное значение 2.",
+        preview: `<h3>Билеты на выставку</h3><p class="preview-sub">Один билет — 100 ₽</p><form id="demoOrder" class="preview-form"><fieldset><legend>Билеты на выставку</legend><label for="demoCount">Количество билетов</label><input id="demoCount" type="text" inputmode="numeric" value="2"><output id="demoTotal">Итого: 200 ₽</output><div class="preview-actions"><input class="preview-btn" type="submit" value="Оформить"><input class="preview-btn secondary" type="reset" value="Сбросить"></div></fieldset></form>`
+      }
+    ];
+
+    const CHEATS = [
+      ["<form>", "Контейнер формы, объединяющий поля и кнопки."],
+      ["<input>", "Поле различного типа: text, radio, checkbox, submit или reset."],
+      ["<button>", "Кликабельная кнопка внутри формы."],
+      ["<select>", "Выпадающий или прокручиваемый список; multiple включает множественный выбор."],
+      ["<option>", "Отдельный пункт списка select или вариант datalist."],
+      ["<optgroup>", "Смысловая группа пунктов с названием в атрибуте label."],
+      ["<datalist>", "Список готовых подсказок для текстового input."],
+      ["<textarea>", "Многострочная текстовая область с закрывающим тегом."],
+      ["<label>", "Подпись поля; for связывает её с id элемента."],
+      ["<fieldset>", "Группа связанных по смыслу полей формы."],
+      ["<legend>", "Название группы fieldset."],
+      ["<output>", "Элемент для результата вычислений или действия пользователя."]
+    ];
+
+    const $ = (selector, root = document) => root.querySelector(selector);
+    const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+    const STORAGE_KEY = "form-lab-session-v1";
+    let session = null;
+    let current = 0;
+    let selectedToken = null;
+    let validation = null;
+    let drag = null;
+    let suppressClickUntil = 0;
+    let timerHandle = null;
+    let helpReturnFocus = null;
+    let pendingReturnFocus = null;
+
+    const els = {
+      welcome: $("#welcome"), game: $("#game"), profileForm: $("#profileForm"), surname: $("#surname"), firstName: $("#firstName"),
+      profileError: $("#profileError"), startLabel: $("#startLabel"), resumeNote: $("#resumeNote"), clearSave: $("#clearSave"),
+      playView: $("#playView"), resultView: $("#resultView"), taskMap: $("#taskMap"), taskTitle: $("#taskTitle"), taskScenario: $("#taskScenario"),
+      taskEyebrow: $("#taskEyebrow"), taskTags: $("#taskTags"), taskNumberBig: $("#taskNumberBig"), missionText: $("#missionText"),
+      theoryText: $("#theoryText"), previewRoot: $("#previewRoot"), previewNote: $("#previewNote"), codeEditor: $("#codeEditor"),
+      tokenPool: $("#tokenPool"), builderBody: $("#builderBody"), hintBox: $("#hintBox"), feedback: $("#feedback"), hintBtn: $("#hintBtn"),
+      resetTaskBtn: $("#resetTaskBtn"), checkBtn: $("#checkBtn"), backBtn: $("#backBtn"), nextBtn: $("#nextBtn"), nextLabel: $("#nextLabel"),
+      hudScore: $("#hudScore"), hudDone: $("#hudDone"), hudTime: $("#hudTime"), progressFill: $("#progressFill"), sidePercent: $("#sidePercent"),
+      playerName: $("#playerName"), avatar: $("#avatar"), fullscreenBtn: $("#fullscreenBtn"), fullscreenLabel: $("#fullscreenLabel"),
+      helpBtn: $("#helpBtn"), helpModal: $("#helpModal"), closeHelpBtn: $("#closeHelpBtn"), cheatGrid: $("#cheatGrid"),
+      pendingModal: $("#pendingModal"), pendingTitle: $("#pendingTitle"), pendingText: $("#pendingText"), pendingList: $("#pendingList"),
+      continuePendingBtn: $("#continuePendingBtn"), finishAnywayBtn: $("#finishAnywayBtn"), closePendingBtn: $("#closePendingBtn"),
+      toastStack: $("#toastStack"), resultName: $("#resultName"), resultTitle: $("#resultTitle"), resultDescription: $("#resultDescription"),
+      finalGrade: $("#finalGrade"), finalScore: $("#finalScore"), gradeRing: $("#gradeRing"), resultTime: $("#resultTime"),
+      verdictOutput: $("#verdictOutput"), breakdown: $("#breakdown"), reviewBtn: $("#reviewBtn"), restartBtn: $("#restartBtn"),
+      copyResultBtn: $("#copyResultBtn"), printResultBtn: $("#printResultBtn")
+    };
+
+    function freshState() {
+      return { placements: {}, hints: 0, mistakes: 0, completed: false, score: 0, tokenOrder: null, completedAt: null };
+    }
+
+    function newSession(surname = "", firstName = "") {
+      return { version: 1, surname, firstName, current: 0, startedAt: Date.now(), finishedAt: null, pausedAt: null, states: TASKS.map(freshState) };
+    }
+
+    function loadSession() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        if (!saved || saved.version !== 1 || !Array.isArray(saved.states) || saved.states.length !== TASKS.length) return null;
+        saved.states = saved.states.map(state => ({ ...freshState(), ...state, placements: state.placements || {} }));
+        return saved;
+      } catch (error) { return null; }
+    }
+
+    function saveSession() {
+      if (!session) return;
+      session.current = current;
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(session)); } catch (error) { /* Game remains usable without storage. */ }
+    }
+
+    function escapeHTML(value) {
+      return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" }[char]));
+    }
+
+    function syntaxHighlight(value) {
+      return escapeHTML(value)
+        .replace(/([a-zA-Z-]+)=/g, '<span class="code-attr">$1</span>=')
+        .replace(/&quot;(.*?)&quot;/g, '<span class="code-value">&quot;$1&quot;</span>')
+        .replace(/(&lt;\/?)([a-zA-Z0-9]+)/g, '$1<span class="code-tag">$2</span>');
+    }
+
+    function shuffledTokens(task, state) {
+      if (!Array.isArray(state.tokenOrder) || state.tokenOrder.length !== task.tokens.length) {
+        state.tokenOrder = task.tokens.map(token => token[0]);
+        for (let i = state.tokenOrder.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [state.tokenOrder[i], state.tokenOrder[j]] = [state.tokenOrder[j], state.tokenOrder[i]];
+        }
+        saveSession();
+      }
+      return state.tokenOrder.map(id => task.tokens.find(token => token[0] === id)).filter(Boolean);
+    }
+
+    function totalScore() { return session ? session.states.reduce((sum, state) => sum + (state.score || 0), 0) : 0; }
+    function doneCount() { return session ? session.states.filter(state => state.completed).length : 0; }
+    function elapsedSeconds() {
+      if (!session) return 0;
+      const end = session.finishedAt || session.pausedAt || Date.now();
+      return Math.max(0, Math.floor((end - session.startedAt) / 1000));
+    }
+    function formatTime(seconds) {
+      const hours = Math.floor(seconds / 3600);
+      const mins = Math.floor((seconds % 3600) / 60);
+      const secs = seconds % 60;
+      return hours ? `${String(hours).padStart(2,"0")}:${String(mins).padStart(2,"0")}:${String(secs).padStart(2,"0")}` : `${String(mins).padStart(2,"0")}:${String(secs).padStart(2,"0")}`;
+    }
+
+    function toast(message, type = "") {
+      const node = document.createElement("div");
+      node.className = `toast ${type}`;
+      node.textContent = message;
+      els.toastStack.append(node);
+      setTimeout(() => { node.style.opacity = "0"; node.style.transform = "translateX(15px)"; }, 3300);
+      setTimeout(() => node.remove(), 3650);
+    }
+
+    function confetti() {
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const colors = ["#c8ff58", "#65e8ff", "#a997ff", "#83eead", "#f3f6f9"];
+      for (let i = 0; i < 34; i++) {
+        const piece = document.createElement("i");
+        piece.className = "confetti";
+        piece.style.left = `${35 + Math.random() * 45}vw`;
+        piece.style.top = `${12 + Math.random() * 16}vh`;
+        piece.style.background = colors[i % colors.length];
+        piece.style.setProperty("--dx", `${(Math.random() - .5) * 480}px`);
+        piece.style.setProperty("--rot", `${Math.random() * 900 - 450}deg`);
+        piece.style.animationDelay = `${Math.random() * .25}s`;
+        document.body.append(piece);
+        setTimeout(() => piece.remove(), 1900);
+      }
+    }
+
+    function updateHUD() {
+      if (!session) return;
+      const done = doneCount();
+      els.hudScore.innerHTML = `${totalScore()} <em>/ 1000</em>`;
+      els.hudDone.innerHTML = `${done} <em>/ 10</em>`;
+      els.progressFill.style.width = `${done * 10}%`;
+      els.sidePercent.textContent = `${done * 10}%`;
+      els.playerName.textContent = `${session.surname} ${session.firstName}`;
+      els.avatar.textContent = `${session.firstName.charAt(0)}${session.surname.charAt(0)}`.toUpperCase();
+      renderTaskMap();
+    }
+
+    function renderTaskMap() {
+      els.taskMap.innerHTML = TASKS.map((task, index) => {
+        const state = session.states[index];
+        return `<button class="map-item ${index === current && !els.playView.classList.contains("hidden") ? "active" : ""} ${state.completed ? "done" : ""}" data-task-index="${index}" type="button" aria-label="Задание ${index + 1}: ${escapeHTML(task.title)}${state.completed ? ", решено" : ""}"><span class="map-number">${state.completed ? '<svg class="icon icon-sm"><use href="#i-check"/></svg>' : String(index + 1).padStart(2,"0")}</span><span class="map-name">${escapeHTML(task.title)}</span>${state.completed ? `<span class="map-score">${state.score}</span>` : ""}</button>`;
+      }).join("");
+    }
+
+    function tokenHTML(token, placed = false) {
+      const state = session.states[current];
+      const selected = selectedToken === token[0] && !state.completed;
+      return `<span class="code-token ${selected ? "selected" : ""}" role="button" tabindex="${state.completed ? -1 : 0}" aria-disabled="${state.completed}" data-token-id="${token[0]}" data-placed="${placed}">${escapeHTML(token[1])}</span>`;
+    }
+
+    function renderBuilder() {
+      const task = TASKS[current];
+      const state = session.states[current];
+      const slots = {};
+      $$(".drop-slot", els.codeEditor).forEach(slot => slots[slot.dataset.slotId] = slot);
+      Object.entries(slots).forEach(([slotId, slot]) => {
+        const tokenId = state.placements[slotId];
+        const token = task.tokens.find(item => item[0] === tokenId);
+        slot.classList.remove("is-wrong", "is-empty", "is-right", "slot-selected-target");
+        if (validation && validation.taskId === task.id) {
+          if (!tokenId && validation.empty.includes(slotId)) slot.classList.add("is-empty");
+          if (tokenId && validation.wrong.includes(slotId)) slot.classList.add("is-wrong");
+          if (tokenId && validation.right.includes(slotId)) slot.classList.add("is-right");
+        }
+        if (selectedToken && !state.completed) slot.classList.add("slot-selected-target");
+        slot.innerHTML = token ? tokenHTML(token, true) : '<span class="slot-placeholder">перетащите блок</span>';
+        slot.setAttribute("aria-label", token ? `Ячейка ${slotId}: ${token[1]}` : `Пустая ячейка ${slotId}`);
+      });
+      const placedIds = new Set(Object.values(state.placements));
+      const available = shuffledTokens(task, state).filter(token => !placedIds.has(token[0]));
+      els.tokenPool.innerHTML = available.length ? available.map(token => tokenHTML(token)).join("") : '<span class="pool-empty">Все блоки размещены. Нажмите «Проверить код».</span>';
+      els.builderBody.classList.toggle("builder-complete", state.completed);
+      els.hintBtn.disabled = state.completed;
+      els.resetTaskBtn.disabled = state.completed;
+      els.checkBtn.disabled = state.completed;
+      els.checkBtn.innerHTML = state.completed ? '<svg class="icon icon-sm"><use href="#i-check"/></svg>Задание решено' : '<svg class="icon icon-sm"><use href="#i-check"/></svg>Проверить код';
+      els.hintBox.classList.toggle("hidden", !state.hints);
+      els.hintBox.innerHTML = state.hints ? `<strong>Подсказка:</strong> ${escapeHTML(task.hint)}` : "";
+    }
+
+    function renderCode(task) {
+      els.codeEditor.innerHTML = "";
+      task.template.split("\n").forEach(line => {
+        const row = document.createElement("div");
+        row.className = "code-line";
+        const number = document.createElement("span");
+        number.className = "line-number";
+        number.textContent = els.codeEditor.children.length + 1;
+        const content = document.createElement("div");
+        content.className = "line-content";
+        const regex = /\[\[([a-zA-Z0-9]+)\]\]/g;
+        let last = 0, match;
+        while ((match = regex.exec(line))) {
+          const staticPart = line.slice(last, match.index);
+          if (staticPart) {
+            const span = document.createElement("span");
+            span.innerHTML = syntaxHighlight(staticPart);
+            content.append(span);
+          }
+          const slot = document.createElement("span");
+          slot.className = `drop-slot ${line.trim() === `[[${match[1]}]]` ? "line-slot" : ""}`;
+          slot.dataset.slotId = match[1];
+          slot.tabIndex = 0;
+          slot.setAttribute("role", "button");
+          content.append(slot);
+          last = regex.lastIndex;
+        }
+        const tail = line.slice(last);
+        if (tail || !line) {
+          const span = document.createElement("span");
+          span.innerHTML = syntaxHighlight(tail) || " ";
+          content.append(span);
+        }
+        row.append(number, content);
+        els.codeEditor.append(row);
+      });
+    }
+
+    function renderTask() {
+      if (!session) return;
+      selectedToken = null;
+      validation = null;
+      els.playView.classList.remove("hidden");
+      els.resultView.classList.add("hidden");
+      const task = TASKS[current];
+      const state = session.states[current];
+      els.taskEyebrow.textContent = `Задание ${String(task.id).padStart(2,"0")} / 10`;
+      els.taskTitle.textContent = task.title;
+      els.taskScenario.textContent = task.scenario;
+      els.taskNumberBig.textContent = String(task.id).padStart(2,"0");
+      els.taskTags.innerHTML = task.tags.map(tag => `<span class="tag">${escapeHTML(tag)}</span>`).join("");
+      els.missionText.textContent = task.mission;
+      els.theoryText.textContent = task.theory;
+      els.previewRoot.innerHTML = task.preview;
+      els.previewNote.textContent = task.note;
+      renderCode(task);
+      if (state.completed) {
+        els.feedback.className = "feedback success";
+        els.feedback.innerHTML = `<strong>Решено на ${state.score} баллов.</strong>${escapeHTML(task.explanation)} ${state.mistakes ? `Ошибок при проверке: ${state.mistakes}.` : "Без ошибочных проверок!"}`;
+        els.feedback.classList.remove("hidden");
+      } else {
+        els.feedback.className = "feedback hidden";
+        els.feedback.innerHTML = "";
+      }
+      els.backBtn.disabled = false;
+      els.backBtn.title = current === 0 ? "Вернуться к анкете" : "Предыдущее задание";
+      els.nextLabel.textContent = current === TASKS.length - 1 ? "К результату" : "Вперёд";
+      renderBuilder();
+      updateHUD();
+      updatePreview();
+      saveSession();
+    }
+
+    function selectToken(tokenId) {
+      if (!session || session.states[current].completed) return;
+      selectedToken = selectedToken === tokenId ? null : tokenId;
+      renderBuilder();
+    }
+
+    function placeToken(slotId, tokenId) {
+      const state = session.states[current];
+      if (state.completed || !TASKS[current].tokens.some(token => token[0] === tokenId)) return;
+      if (state.placements[slotId] === tokenId) { selectedToken = null; renderBuilder(); return; }
+      const sourceSlot = Object.keys(state.placements).find(key => state.placements[key] === tokenId);
+      const occupiedToken = state.placements[slotId];
+      // If the target already contains a block, swap the blocks instead of losing one.
+      if (sourceSlot) delete state.placements[sourceSlot];
+      if (occupiedToken && sourceSlot) state.placements[sourceSlot] = occupiedToken;
+      state.placements[slotId] = tokenId;
+      selectedToken = null;
+      validation = null;
+      els.feedback.className = "feedback hidden";
+      saveSession();
+      renderBuilder();
+    }
+
+    function returnToken(tokenId) {
+      const state = session.states[current];
+      if (state.completed) return;
+      Object.keys(state.placements).forEach(key => { if (state.placements[key] === tokenId) delete state.placements[key]; });
+      selectedToken = null;
+      validation = null;
+      saveSession();
+      renderBuilder();
+    }
+
+    function checkTask() {
+      const task = TASKS[current], state = session.states[current];
+      if (state.completed) return;
+      const wrong = [], empty = [], right = [];
+      Object.entries(task.answers).forEach(([slotId, accepted]) => {
+        const tokenId = state.placements[slotId];
+        if (!tokenId) empty.push(slotId);
+        else if (!accepted.includes(tokenId)) wrong.push(slotId);
+        else right.push(slotId);
+      });
+      if (!wrong.length && !empty.length) {
+        state.completed = true;
+        state.completedAt = Date.now();
+        state.score = Math.max(40, 100 - state.hints * 15 - state.mistakes * 10);
+        session.finishedAt = doneCount() === TASKS.length ? state.completedAt : null;
+        validation = null;
+        selectedToken = null;
+        saveSession();
+        renderTask();
+        confetti();
+        toast(`Задание ${task.id} выполнено: +${state.score} баллов`, "success");
+        return;
+      }
+      state.mistakes++;
+      validation = { taskId: task.id, wrong, empty, right };
+      saveSession();
+      renderBuilder();
+      const possible = Math.max(40, 100 - state.hints * 15 - state.mistakes * 10);
+      els.feedback.className = "feedback error";
+      const problems = [];
+      if (empty.length) problems.push(`пустых ячеек: ${empty.length}`);
+      if (wrong.length) problems.push(`неверных блоков: ${wrong.length}`);
+      els.feedback.innerHTML = `<strong>Код пока не собран.</strong>${problems.join(", ")}. Исправьте выделенные места. Максимум за эту попытку теперь ${possible} баллов.`;
+      els.feedback.classList.remove("hidden");
+    }
+
+    function goTo(index, focus = true) {
+      if (!session) return;
+      current = Math.max(0, Math.min(TASKS.length - 1, index));
+      saveSession();
+      renderTask();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (focus) setTimeout(() => els.taskTitle.focus({ preventScroll: true }), 100);
+    }
+
+    function nextTask() {
+      if (current < TASKS.length - 1) {
+        goTo(current + 1);
+        return;
+      }
+      if (doneCount() === TASKS.length) showResults(true);
+      else openPendingModal();
+    }
+
+    function previousTask() {
+      if (current > 0) goTo(current - 1);
+      else showWelcome();
+    }
+
+    function gradeFor(score) { return score >= 900 ? 5 : score >= 750 ? 4 : score >= 550 ? 3 : 2; }
+
+    function openPendingModal() {
+      const pending = TASKS.map((task, index) => ({ task, index, state: session.states[index] })).filter(item => !item.state.completed);
+      if (!pending.length) { showResults(true); return; }
+      if (!els.helpModal.classList.contains("hidden")) closeHelp();
+      els.pendingText.textContent = `Проверено ${doneCount()} из 10 заданий. Незавершённые задания получат 0 баллов, если завершить сейчас. Их можно открыть и проверить, а затем вернуться к результату.`;
+      els.pendingList.innerHTML = pending.map(item => `<button class="pending-item" data-pending-index="${item.index}" type="button"><span class="map-number">${String(item.task.id).padStart(2,"0")}</span><span>${escapeHTML(item.task.title)}</span><b>не проверено</b></button>`).join("");
+      pendingReturnFocus = document.activeElement;
+      els.pendingModal.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+      els.continuePendingBtn.focus();
+    }
+
+    function closePendingModal(restoreFocus = true) {
+      els.pendingModal.classList.add("hidden");
+      if (els.helpModal.classList.contains("hidden")) document.body.style.overflow = "";
+      if (restoreFocus && pendingReturnFocus) pendingReturnFocus.focus();
+    }
+
+    function showResults(allowIncomplete = false) {
+      if (doneCount() !== TASKS.length && !allowIncomplete) { openPendingModal(); return; }
+      closePendingModal(false);
+      if (!session.finishedAt) {
+        const completionTimes = session.states.map(state => state.completedAt).filter(Boolean);
+        session.finishedAt = doneCount() === TASKS.length && completionTimes.length ? Math.max(...completionTimes) : Date.now();
+      }
+      els.playView.classList.add("hidden");
+      els.resultView.classList.remove("hidden");
+      renderTaskMap();
+      const score = totalScore(), grade = gradeFor(score);
+      const pendingCount = TASKS.length - doneCount();
+      const perfect = session.states.filter(state => state.score === 100).length;
+      const messages = {
+        5: ["Отличная работа!", "Вы уверенно соединяете элементы HTML-форм в рабочие конструкции. Можно переходить к более сложным интерфейсам."],
+        4: ["Хороший результат!", "Основные элементы форм освоены. Повторите задания с потерянными баллами, чтобы закрепить атрибуты и структуру."],
+        3: ["База уже собрана", "Вы справились со всеми миссиями, но некоторые конструкции стоит повторить. Откройте разбор решений и шпаргалку."],
+        2: ["Нужна ещё одна попытка", "Все задания пройдены, но ошибки и подсказки снизили результат. Разберите решения и попробуйте пройти тренажёр заново."]
+      };
+      els.finalGrade.textContent = grade;
+      els.finalScore.textContent = `${score} / 1000`;
+      els.gradeRing.style.setProperty("--percent", score / 10);
+      els.resultTitle.textContent = pendingCount ? "Маршрут завершён не полностью" : messages[grade][0];
+      els.resultDescription.textContent = pendingCount
+        ? `Проверено ${doneCount()} из 10 заданий, поэтому за ${pendingCount} непроверенных миссий начислено 0 баллов. Откройте нужное задание в списке ниже, соберите код и проверьте его.`
+        : messages[grade][1];
+      els.resultName.textContent = `${session.surname} ${session.firstName}`;
+      els.resultTime.textContent = formatTime(elapsedSeconds());
+      els.verdictOutput.textContent = `${pendingCount ? `Незавершённых заданий: ${pendingCount}. ` : ""}Безупречных решений: ${perfect} из 10. Оценка выставлена по шкале: 5 — от 900, 4 — от 750, 3 — от 550 баллов.`;
+      els.breakdown.innerHTML = TASKS.map((task, index) => {
+        const state = session.states[index];
+        return `<button class="result-task ${state.completed ? "" : "pending"}" data-task-index="${index}" type="button"><span class="map-number">${String(task.id).padStart(2,"0")}</span><span><strong>${escapeHTML(task.title)}</strong><small>${state.completed ? `${state.mistakes} ошибок · ${state.hints ? "с подсказкой" : "без подсказки"}` : "не проверено · 0 баллов"}</small></span><b>${state.score}</b></button>`;
+      }).join("");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      confetti();
+      saveSession();
+    }
+
+    function updatePreview() {
+      if (!session || !els.previewRoot) return;
+      const id = TASKS[current].id;
+      if (id === 2) {
+        const value = $("#demoStudent")?.value.trim();
+        $("#previewNameOut").textContent = value ? `Вы ввели: ${value}` : "Поле пока пустое";
+      }
+      if (id === 3) {
+        const length = $("#demoReview")?.value.length || 0;
+        $("#reviewCount").textContent = `${length} / 180 символов`;
+      }
+      if (id === 4) {
+        const checked = $("input[name='demoDelivery']:checked", els.previewRoot);
+        $("#deliveryOut").textContent = `Выбрано: ${checked ? checked.value : "ничего"}`;
+      }
+      if (id === 5) {
+        const count = $$("input[name='demoClub']:checked", els.previewRoot).length;
+        $("#clubCount").textContent = `Выбрано: ${count}`;
+      }
+      if (id === 6) $("#cityOut").textContent = `Выбрано: ${$("#demoCity").value}`;
+      if (id === 7) $("#courseOut").textContent = `Выбрано курсов: ${$("#demoCourses").selectedOptions.length}`;
+      if (id === 8) $("#trackOut").textContent = `Выбрано: ${$("#demoTrack").value}`;
+      if (id === 9) {
+        const value = $("#demoEditor").value.trim();
+        $("#editorOut").textContent = value ? `Ваш редактор: ${value}` : "Введите или выберите редактор";
+      }
+      if (id === 10) {
+        const raw = $("#demoCount").value.trim();
+        const count = Number(raw);
+        const valid = raw !== "" && Number.isInteger(count) && count >= 0 && count <= 20;
+        $("#demoTotal").textContent = valid ? `Итого: ${count * 100} ₽` : "Введите целое число от 0 до 20";
+      }
+    }
+
+    function startGame(event) {
+      event.preventDefault();
+      const surname = els.surname.value.trim(), firstName = els.firstName.value.trim();
+      els.profileError.textContent = "";
+      if (surname.length < 2 || firstName.length < 2) {
+        els.profileError.textContent = "Введите фамилию и имя — минимум по 2 символа.";
+        return;
+      }
+      if (!session || session.surname !== surname || session.firstName !== firstName) session = newSession(surname, firstName);
+      if (!session.finishedAt && session.pausedAt) {
+        session.startedAt += Math.max(0, Date.now() - session.pausedAt);
+        session.pausedAt = null;
+      }
+      closePendingModal(false);
+      current = Math.max(0, Math.min(9, Number(session.current) || 0));
+      els.welcome.classList.add("hidden");
+      els.game.classList.remove("hidden");
+      updateHUD();
+      if (doneCount() === TASKS.length) showResults(); else renderTask();
+      clearInterval(timerHandle);
+      timerHandle = setInterval(() => { els.hudTime.textContent = formatTime(elapsedSeconds()); }, 1000);
+      els.hudTime.textContent = formatTime(elapsedSeconds());
+      saveSession();
+    }
+
+    function showWelcome() {
+      if (!session) return;
+      if (!els.helpModal.classList.contains("hidden")) closeHelp();
+      closePendingModal(false);
+      if (!session.finishedAt && !session.pausedAt) session.pausedAt = Date.now();
+      clearInterval(timerHandle);
+      timerHandle = null;
+      saveSession();
+      els.game.classList.add("hidden");
+      els.welcome.classList.remove("hidden");
+      els.surname.value = session.surname || "";
+      els.firstName.value = session.firstName || "";
+      els.resumeNote.classList.remove("hidden");
+      els.startLabel.textContent = doneCount() === TASKS.length ? "Посмотреть результат" : doneCount() ? `Продолжить · ${doneCount()} / 10` : "Начать тренировку";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      toast("Прогресс сохранён. Продолжите, когда будете готовы.");
+    }
+
+    function resetWholeGame(keepProfile = true) {
+      const surname = keepProfile && session ? session.surname : "";
+      const firstName = keepProfile && session ? session.firstName : "";
+      session = newSession(surname, firstName);
+      current = 0;
+      saveSession();
+      renderTask();
+      toast("Новая попытка началась. Баллы и подсказки сброшены.", "success");
+    }
+
+    function openHelp() {
+      helpReturnFocus = document.activeElement;
+      els.helpModal.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+      els.closeHelpBtn.focus();
+    }
+    function closeHelp() {
+      els.helpModal.classList.add("hidden");
+      document.body.style.overflow = "";
+      helpReturnFocus?.focus();
+    }
+
+    function copyResult() {
+      const text = `FORM LAB — Элементы HTML-форм\n${session.surname} ${session.firstName}\nРезультат: ${totalScore()} / 1000\nОценка: ${gradeFor(totalScore())}\nВремя: ${formatTime(elapsedSeconds())}`;
+      const fallback = () => {
+        const area = document.createElement("textarea");
+        area.value = text; area.style.position = "fixed"; area.style.opacity = "0";
+        document.body.append(area); area.select();
+        try {
+          const copied = document.execCommand("copy");
+          toast(copied ? "Результат скопирован." : "Не удалось скопировать автоматически.", copied ? "success" : "error");
+        }
+        catch (error) { toast("Не удалось скопировать автоматически.", "error"); }
+        area.remove();
+      };
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(() => toast("Результат скопирован.", "success")).catch(fallback);
+      else fallback();
+    }
+
+    /* Pointer drag: pointer capture, forgiving drop areas, click and keyboard alternatives. */
+    function slotNearPoint(x, y) {
+      if (!session) return null;
+      const direct = document.elementFromPoint(x, y)?.closest(".drop-slot, .token-pool");
+      if (direct && (els.codeEditor.contains(direct) || els.tokenPool.contains(direct))) return direct;
+      let closest = null, bestDistance = 54;
+      $$(".drop-slot", els.codeEditor).forEach(slot => {
+        const rect = slot.getBoundingClientRect();
+        const dx = x < rect.left ? rect.left - x : x > rect.right ? x - rect.right : 0;
+        const dy = y < rect.top ? rect.top - y : y > rect.bottom ? y - rect.bottom : 0;
+        const distance = Math.hypot(dx, dy);
+        if (distance < bestDistance) { bestDistance = distance; closest = slot; }
+      });
+      return closest;
+    }
+
+    function createDragGhost(source, x, y) {
+      const ghost = source.cloneNode(true);
+      ghost.classList.add("drag-ghost");
+      ghost.classList.remove("selected", "dragging-source");
+      ghost.style.width = `${source.getBoundingClientRect().width}px`;
+      ghost.style.left = `${x + 10}px`;
+      ghost.style.top = `${y + 10}px`;
+      document.body.append(ghost);
+      return ghost;
+    }
+
+    function clearDrag() {
+      if (!drag) return;
+      const currentDrag = drag;
+      drag = null;
+      currentDrag.ghost?.remove();
+      currentDrag.source?.classList.remove("dragging-source");
+      $$(".drag-over", els.builderBody).forEach(node => node.classList.remove("drag-over"));
+      document.body.classList.remove("is-dragging");
+      try { currentDrag.source?.releasePointerCapture(currentDrag.pointerId); } catch (error) { /* Capture may already be released. */ }
+    }
+
+    function moveGhost(x, y) {
+      if (!drag) return;
+      if (!drag.ghost) {
+        if (Math.hypot(x - drag.startX, y - drag.startY) < 6) return;
+        drag.moved = true;
+        drag.ghost = createDragGhost(drag.source, x, y);
+        drag.source.classList.add("dragging-source");
+        document.body.classList.add("is-dragging");
+      }
+      drag.ghost.style.left = `${x + 10}px`;
+      drag.ghost.style.top = `${y + 10}px`;
+      const over = slotNearPoint(x, y);
+      if (drag.over !== over) {
+        drag.over?.classList.remove("drag-over");
+        drag.over = over;
+        drag.over?.classList.add("drag-over");
+      }
+    }
+
+    document.addEventListener("pointerdown", event => {
+      const token = event.target.closest(".code-token");
+      if (!token || !els.builderBody.contains(token) || !session || session.states[current].completed || event.button !== 0 || !event.isPrimary) return;
+      if (drag) clearDrag();
+      event.preventDefault();
+      token.focus({ preventScroll: true });
+      try { token.setPointerCapture(event.pointerId); } catch (error) { /* Older browsers use document events. */ }
+      drag = { id: token.dataset.tokenId, ghost: null, source: token, startX: event.clientX, startY: event.clientY, moved: false, over: null, pointerId: event.pointerId };
+    });
+
+    document.addEventListener("pointermove", event => {
+      if (!drag || event.pointerId !== drag.pointerId) return;
+      event.preventDefault();
+      moveGhost(event.clientX, event.clientY);
+    }, { passive: false });
+
+    document.addEventListener("pointerup", event => {
+      if (!drag || event.pointerId !== drag.pointerId) return;
+      const finished = drag;
+      const target = slotNearPoint(event.clientX, event.clientY) || finished.over;
+      const moved = finished.moved;
+      const tokenId = finished.id;
+      clearDrag();
+      suppressClickUntil = Date.now() + 250;
+      if (!moved) { selectToken(tokenId); return; }
+      if (target?.classList.contains("drop-slot") && els.codeEditor.contains(target)) placeToken(target.dataset.slotId, tokenId);
+      else if (target?.classList.contains("token-pool")) returnToken(tokenId);
+    });
+
+    document.addEventListener("pointercancel", () => clearDrag());
+    window.addEventListener("blur", () => clearDrag());
+    window.addEventListener("resize", () => clearDrag());
+
+    els.builderBody.addEventListener("click", event => {
+      if (!session || session.states[current].completed) return;
+      if (Date.now() < suppressClickUntil && event.target.closest(".code-token")) return;
+      const slot = event.target.closest(".drop-slot");
+      if (slot) {
+        if (selectedToken) placeToken(slot.dataset.slotId, selectedToken);
+        else {
+          const tokenId = session.states[current].placements[slot.dataset.slotId];
+          if (tokenId) selectToken(tokenId);
+        }
+        return;
+      }
+      if (event.target.closest("#tokenPool") && selectedToken) returnToken(selectedToken);
+    });
+
+    els.builderBody.addEventListener("keydown", event => {
+      if (!["Enter", " "].includes(event.key) || session?.states[current].completed) return;
+      const token = event.target.closest(".code-token");
+      const slot = event.target.closest(".drop-slot");
+      if (token) { event.preventDefault(); selectToken(token.dataset.tokenId); }
+      else if (slot) {
+        event.preventDefault();
+        if (selectedToken) placeToken(slot.dataset.slotId, selectedToken);
+        else if (session.states[current].placements[slot.dataset.slotId]) selectToken(session.states[current].placements[slot.dataset.slotId]);
+      }
+    });
+
+    els.profileForm.addEventListener("submit", startGame);
+    els.clearSave.addEventListener("click", () => {
+      try { localStorage.removeItem(STORAGE_KEY); } catch (error) {}
+      session = null; current = 0;
+      els.resumeNote.classList.add("hidden"); els.startLabel.textContent = "Начать тренировку";
+      els.surname.value = ""; els.firstName.value = ""; els.surname.focus();
+      toast("Сохранение удалено.");
+    });
+    els.taskMap.addEventListener("click", event => { const item = event.target.closest("[data-task-index]"); if (item) goTo(Number(item.dataset.taskIndex)); });
+    els.breakdown.addEventListener("click", event => { const item = event.target.closest("[data-task-index]"); if (item) goTo(Number(item.dataset.taskIndex)); });
+    els.backBtn.addEventListener("click", previousTask);
+    els.nextBtn.addEventListener("click", nextTask);
+    els.checkBtn.addEventListener("click", checkTask);
+    els.closePendingBtn.addEventListener("click", () => closePendingModal());
+    els.pendingModal.addEventListener("click", event => { if (event.target === els.pendingModal) closePendingModal(); });
+    els.pendingList.addEventListener("click", event => {
+      const item = event.target.closest("[data-pending-index]");
+      if (!item) return;
+      closePendingModal(false);
+      goTo(Number(item.dataset.pendingIndex));
+    });
+    els.continuePendingBtn.addEventListener("click", () => {
+      const firstPending = session.states.findIndex(state => !state.completed);
+      closePendingModal(false);
+      if (firstPending >= 0) goTo(firstPending);
+    });
+    els.finishAnywayBtn.addEventListener("click", () => {
+      closePendingModal(false);
+      showResults(true);
+    });
+    els.hintBtn.addEventListener("click", () => {
+      const state = session.states[current];
+      if (!state.hints) { state.hints = 1; saveSession(); toast("Подсказка открыта: максимум за задание снижен на 15 баллов."); }
+      renderBuilder();
+    });
+    els.resetTaskBtn.addEventListener("click", () => {
+      session.states[current].placements = {}; selectedToken = null; validation = null;
+      els.feedback.className = "feedback hidden";
+      saveSession(); renderBuilder(); toast("Блоки возвращены в палитру. Баллы не изменились.");
+    });
+    els.previewRoot.addEventListener("input", updatePreview);
+    els.previewRoot.addEventListener("change", updatePreview);
+    els.previewRoot.addEventListener("reset", () => setTimeout(updatePreview, 0));
+    els.previewRoot.addEventListener("submit", event => {
+      event.preventDefault(); updatePreview();
+      toast("Учебный макет работает. Данные не отправляются на сервер.", "success");
+    });
+    els.fullscreenBtn.addEventListener("click", async () => {
+      try {
+        if (!document.fullscreenElement) await document.documentElement.requestFullscreen();
+        else await document.exitFullscreen();
+      } catch (error) { toast("Браузер не разрешил полноэкранный режим.", "error"); }
+    });
+    document.addEventListener("fullscreenchange", () => {
+      els.fullscreenLabel.textContent = document.fullscreenElement ? "Выйти из полноэкранного" : "Во весь экран";
+      els.fullscreenBtn.title = document.fullscreenElement ? "Выйти из полноэкранного режима" : "На весь экран";
+    });
+    els.helpBtn.addEventListener("click", openHelp);
+    els.closeHelpBtn.addEventListener("click", closeHelp);
+    els.helpModal.addEventListener("click", event => { if (event.target === els.helpModal) closeHelp(); });
+    els.reviewBtn.addEventListener("click", () => {
+      let lowest = 0;
+      session.states.forEach((state, index) => { if (state.score < session.states[lowest].score) lowest = index; });
+      goTo(lowest);
+    });
+    els.restartBtn.addEventListener("click", () => { if (confirm("Начать заново? Все баллы текущей попытки будут сброшены.")) resetWholeGame(true); });
+    els.copyResultBtn.addEventListener("click", copyResult);
+    els.printResultBtn.addEventListener("click", () => window.print());
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        if (drag) { clearDrag(); return; }
+        if (!els.pendingModal.classList.contains("hidden")) { closePendingModal(); return; }
+        if (!els.helpModal.classList.contains("hidden")) { closeHelp(); return; }
+      }
+      const modalOpen = !els.pendingModal.classList.contains("hidden") || !els.helpModal.classList.contains("hidden");
+      const onTasks = session && !els.game.classList.contains("hidden") && !els.playView.classList.contains("hidden");
+      if (onTasks && !modalOpen) {
+        if (event.altKey && event.key === "ArrowRight") { event.preventDefault(); nextTask(); }
+        if (event.altKey && event.key === "ArrowLeft") { event.preventDefault(); previousTask(); }
+      }
+    });
+
+    function init() {
+      els.cheatGrid.innerHTML = CHEATS.map(([tag, description]) => `<div class="cheat-item"><code>${escapeHTML(tag)}</code><p>${escapeHTML(description)}</p></div>`).join("");
+      session = loadSession();
+      if (session) {
+        els.surname.value = session.surname || ""; els.firstName.value = session.firstName || "";
+        els.resumeNote.classList.remove("hidden");
+        els.startLabel.textContent = doneCount() === TASKS.length ? "Посмотреть результат" : doneCount() ? `Продолжить · ${doneCount()} / 10` : "Начать тренировку";
+      }
+    }
+    init();
+  </script>
+<script type="module" src="./vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;cfb6543e268d4ceb92c8170675caa481&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+</body></html>
